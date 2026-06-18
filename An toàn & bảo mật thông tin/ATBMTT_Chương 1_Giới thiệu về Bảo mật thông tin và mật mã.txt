@@ -1,0 +1,361 @@
+# Multiple Choice Questions for Chapter 1: Introduction to Information Security and Cryptography
+
+Câu 1: Mục đích chính của an toàn và bảo mật thông tin là gì?  
+A. Tăng tốc độ xử lý dữ liệu  
+*B. Đảm bảo tính bí mật, toàn vẹn, và sẵn sàng của thông tin  
+C. Tối ưu hóa phần cứng máy tính  
+D. Giảm chi phí vận hành hệ thống  
+
+Câu 2: Trong mô hình truyền tin bảo mật, kênh truyền thông được giả định là:  
+A. Hoàn toàn an toàn  
+*B. Không an toàn  
+C. Chỉ an toàn với người gửi  
+D. Chỉ an toàn với người nhận  
+
+Câu 3: Mật mã học (cryptology) bao gồm hai lĩnh vực chính nào?  
+A. Mã hóa và lập trình  
+*B. Mã hóa và thám mã  
+C. Thám mã và quản lý khóa  
+D. Mã hóa và phân tích dữ liệu  
+
+Câu 4: Theo luật Kirchoff, yếu tố nào đảm bảo tính an toàn của hệ mã?  
+A. Sự phức tạp của thuật toán mã hóa  
+*B. Sự bí mật của khóa  
+C. Kích thước của bản rõ  
+D. Độ dài của bản mã  
+
+Câu 5: Một hệ mã mật được định nghĩa là bộ 5 (P, C, K, E, D), trong đó P là:  
+A. Không gian khóa  
+*B. Không gian bản rõ  
+C. Không gian bản mã  
+D. Hàm mã hóa  
+
+Câu 6: Tính chất quan trọng nhất của một hệ mã mật là gì?  
+*A. Hàm mã hóa phải là đơn ánh  
+B. Hàm mã hóa phải là toàn ánh  
+C. Hàm giải mã phải là đơn ánh  
+D. Hàm giải mã phải là toàn ánh  
+
+Câu 7: Trong mô hình truyền tin cơ bản của mật mã học, ai là người có thể nghe trộm thông tin?  
+A. Người gửi (Sender)  
+B. Người nhận (Receiver)  
+*C. Kẻ địch (Enemy)  
+D. Trọng tài (Arbitrator)  
+
+Câu 8: Hai phương thức mã hóa cơ bản được sử dụng trong các hệ mã là:  
+*A. Thay thế và hoán vị  
+B. Thay thế và nén dữ liệu  
+C. Hoán vị và nén dữ liệu  
+D. Thay thế và phân tích tần số  
+
+Câu 9: Mật mã học được coi là một ngành khoa học từ năm nào?  
+*A. 1949  
+B. 1835  
+C. 2000  
+D. 1200  
+
+Câu 10: Ai là người đưa ra lý thuyết thông tin, đánh dấu sự phát triển của mật mã học hiện đại?  
+A. Julius Caesar  
+*B. Claude Shannon  
+C. Abu al-Kindi  
+D. Blaise De Vigenere  
+
+Câu 11: Một trong những ứng dụng đầu tiên của mật mã học là trong lĩnh vực nào?  
+A. Thương mại điện tử  
+*B. Quân sự và ngoại giao  
+C. Truyền thông xã hội  
+D. Giáo dục  
+
+Câu 12: Hệ thống thông tin bao gồm những thành phần nào?  
+*A. Phần cứng, phần mềm, dữ liệu, truyền thông, con người  
+B. Phần cứng, dữ liệu, mạng  
+C. Phần mềm, dữ liệu, giao thức  
+D. Phần cứng, phần mềm, giao thức  
+
+Câu 13: Mối đe dọa nào sau đây là một hình thức tấn công vào hệ thống thông tin?  
+*A. Sửa đổi trái phép  
+B. Cập nhật phần mềm  
+C. Sao lưu dữ liệu  
+D. Tăng dung lượng lưu trữ  
+
+Câu 14: Tính bí mật trong an toàn bảo mật thông tin đảm bảo điều gì?  
+*A. Dữ liệu chỉ được truy cập bởi người có thẩm quyền  
+B. Dữ liệu luôn sẵn sàng  
+C. Dữ liệu không bị sửa đổi  
+D. Dữ liệu được nén để tiết kiệm dung lượng  
+
+Câu 15: Nguyên tắc nào sau đây thuộc về an toàn bảo mật thông tin?  
+*A. Tài sản được bảo vệ cho đến khi hết giá trị sử dụng  
+B. Tài sản phải được mã hóa vĩnh viễn  
+C. Tài sản chỉ được bảo vệ trong 24 giờ  
+D. Tài sản không cần bảo vệ nếu không quan trọng  
+
+Câu 16: Mục tiêu nào sau đây không thuộc ba mục tiêu chính của an toàn bảo mật thông tin?  
+A. Tính bí mật  
+B. Tính toàn vẹn  
+C. Tính sẵn sàng  
+*D. Tính thẩm mỹ  
+
+Câu 17: Theo tài liệu, tài sản của một hệ thống thông tin không bao gồm:  
+A. Phần cứng  
+B. Phần mềm  
+C. Dữ liệu  
+*D. Giao diện người dùng  
+
+Câu 18: Phương pháp mã hóa thay thế hoạt động như thế nào?  
+A. Sắp xếp lại vị trí các ký tự trong bản rõ  
+*B. Thay thế ký tự hoặc nhóm ký tự bằng các ký hiệu khác  
+C. Nén dữ liệu để giảm kích thước  
+D. Tạo khóa ngẫu nhiên cho mỗi ký tự  
+
+Câu 19: Phương pháp mã hóa hoán vị có đặc điểm gì?  
+A. Thay thế ký tự bằng ký hiệu khác  
+*B. Sắp xếp lại thứ tự các ký tự trong bản rõ  
+C. Tạo khóa công khai  
+D. Phân tích tần số ký tự  
+
+Câu 20: Trong lịch sử mật mã học, ai là người đã sử dụng thuật toán thay thế đơn giản trong cuộc chiến tranh Gallic?  
+A. Claude Shannon  
+*B. Julius Caesar  
+C. Abu al-Kindi  
+D. Roger Bacon  
+
+Câu 21: Các biện pháp ngăn chặn mối đe dọa đối với hệ thống thông tin bao gồm:  
+*A. Điều khiển qua phần mềm, phần cứng, và chính sách tổ chức  
+B. Chỉ điều khiển qua phần mềm  
+C. Chỉ điều khiển qua phần cứng  
+D. Chỉ điều khiển qua giao thức  
+
+Câu 22: Theo tài liệu, thám mã (cryptanalysis) tập trung vào:  
+A. Tạo các thuật toán mã hóa  
+*B. Phá mã hoặc tạo mã giả  
+C. Quản lý khóa  
+D. Thiết kế phần mềm  
+
+Câu 23: Trong hệ mã mật, không gian khóa (K) là gì?  
+A. Tập hợp các bản rõ  
+B. Tập hợp các bản mã  
+*C. Tập hợp các khóa có thể có  
+D. Tập hợp các hàm mã hóa  
+
+Câu 24: Mật mã học hiện đại được xây dựng dựa trên các ngành khoa học nào?  
+*A. Toán học, số học, xác suất  
+B. Vật lý, hóa học, sinh học  
+C. Kinh tế, xã hội học, tâm lý học  
+D. Lập trình, thiết kế phần mềm  
+
+Câu 25: Trong mô hình truyền tin cơ bản, bản rõ (Plaintext) là gì?  
+A. Dữ liệu đã được mã hóa  
+*B. Dữ liệu có thể hiểu được trước khi mã hóa  
+C. Khóa dùng để mã hóa  
+D. Kênh truyền thông  
+
+Câu 26: Theo luật Kirchoff, điều gì không nên dựa vào để đảm bảo an toàn của hệ mã?  
+A. Sự bí mật của khóa  
+*B. Sự phức tạp của thuật toán mã hóa  
+C. Kích thước của bản rõ  
+D. Độ dài của bản mã  
+
+Câu 27: Ai là người đầu tiên phát triển phương pháp thám mã dựa trên phân tích tần số?  
+A. Julius Caesar  
+B. Claude Shannon  
+*C. Abu al-Kindi  
+D. Blaise De Vigenere  
+
+Câu 28: Trong hệ mã mật, hàm giải mã (d_k) có mối quan hệ thế nào với hàm mã hóa (e_k)?  
+*A. Là ánh xạ ngược của hàm mã hóa  
+B. Là hàm giống hệt hàm mã hóa  
+C. Là hàm không liên quan đến mã hóa  
+D. Là hàm tạo khóa  
+
+Câu 29: Trong thời kỳ tiền khoa học của mật mã học, nó được coi là:  
+A. Một ngành khoa học chính thức  
+*B. Một nghệ thuật hơn là khoa học  
+C. Một lĩnh vực không được ứng dụng  
+D. Một ngành công nghệ cao  
+
+Câu 30: Một hệ mã mật đảm bảo rằng sau khi mã hóa và giải mã, kết quả là:  
+A. Bản mã mới  
+*B. Bản rõ ban đầu  
+C. Khóa mới  
+D. Dữ liệu bị nén  
+
+Câu 31: Đối tượng nào sau đây là mối đe dọa từ bên trong hệ thống?  
+A. Hacker  
+*B. Insider  
+C. Spyware  
+D. Cracker  
+
+Câu 32: Mục tiêu "tính toàn vẹn" của an toàn bảo mật thông tin đảm bảo điều gì?  
+*A. Dữ liệu chỉ được sửa đổi bởi người có thẩm quyền  
+B. Dữ liệu luôn sẵn sàng  
+C. Dữ liệu được mã hóa  
+D. Dữ liệu không bị nghe trộm  
+
+Câu 33: Mật mã học được sử dụng đầu tiên bởi những nền văn minh nào?  
+*A. Ai Cập cổ đại và Ba Tư cổ  
+B. Hy Lạp hiện đại và La Mã hiện đại  
+C. Trung Quốc và Nhật Bản  
+D. Ấn Độ và Việt Nam  
+
+Câu 34: Trong hệ mã mật, khi |C| = |P|, hàm mã hóa là gì?  
+A. Một đơn ánh  
+B. Một toàn ánh  
+*C. Một hoán vị  
+D. Một ánh xạ ngẫu nhiên  
+
+Câu 35: Theo tài liệu, các loại truy cập cần được bảo vệ trong tính bí mật bao gồm:  
+*A. Đọc, xem, in ấn, sử dụng chương trình  
+B. Sao chép, nén, lưu trữ  
+C. Tạo, xóa, chỉnh sửa  
+D. Nén, truyền, mã hóa  
+
+Câu 36: Mối đe dọa "cản thiệp" trong hệ thống thông tin là gì?  
+*A. Truy cập trái phép bởi người không có thẩm quyền  
+B. Sao lưu dữ liệu  
+C. Cập nhật phần mềm  
+D. Tăng dung lượng lưu trữ  
+
+Câu 37: Mật mã học có lịch sử khoảng bao nhiêu năm?  
+A. 1000 năm  
+B. 2000 năm  
+*C. 4000 năm  
+D. 500 năm  
+
+Câu 38: Trong mô hình truyền tin bảo mật, vai trò của khóa (K) là gì?  
+A. Tạo bản rõ  
+*B. Đảm bảo tính bí mật của thông tin  
+C. Tạo kênh truyền an toàn  
+D. Lưu trữ bản mã  
+
+Câu 39: Các phương tiện đảm bảo an toàn bảo mật thông tin phải độc lập với:  
+A. Phần mềm hệ thống  
+B. Phần cứng máy tính  
+*C. Phương tiện lưu trữ và vận chuyển vật lý  
+D. Giao thức mạng  
+
+Câu 40: Trong lịch sử, tài liệu nào của Abu al-Kindi được tìm thấy vào năm 1987?  
+A. Treatise on the Astrolabe  
+*B. A manuscript on Deciphering Cryptography Messages  
+C. Secret Work of Art  
+D. Communication Theory  
+
+Câu 41: Một trong hai nguyên tắc của an toàn bảo mật thông tin là:  
+*A. Tài sản được bảo vệ cho đến khi hết giá trị sử dụng  
+B. Tài sản phải được mã hóa hai lần  
+C. Tài sản chỉ được bảo vệ trong 24 giờ  
+D. Tài sản không cần bảo vệ nếu không quan trọng  
+
+Câu 42: Trong hệ mã mật, không gian bản mã (C) là gì?  
+A. Tập hợp các bản rõ  
+*B. Tập hợp các bản mã có thể có  
+C. Tập hợp các khóa  
+D. Tập hợp các hàm mã hóa  
+
+Câu 43: Mục đích của thám mã (cryptanalysis) là gì?  
+A. Tạo các hệ mã mới  
+*B. Phá mã hoặc tạo mã giả  
+C. Quản lý khóa  
+D. Thiết kế phần mềm  
+
+Câu 44: Theo tài liệu, ai đã viết về mật mã học trong tác phẩm "Secret Work of Art and the Nullity of Magic"?  
+A. Claude Shannon  
+*B. Roger Bacon  
+C. Abu al-Kindi  
+D. Julius Caesar  
+
+Câu 45: Trong mô hình truyền tin cơ bản, bản mã (Ciphertext) là gì?  
+A. Dữ liệu có thể hiểu được  
+*B. Dữ liệu không thể hiểu được sau khi mã hóa  
+C. Khóa dùng để mã hóa  
+D. Kênh truyền thông  
+
+Câu 46: Theo luật Kirchoff, hệ mã mật được trình bày dưới giả thiết nào?  
+*A. Kẻ địch biết thuật toán mã hóa  
+B. Kẻ địch không biết thuật toán mã hóa  
+C. Kẻ địch không biết khóa  
+D. Kẻ địch biết cả thuật toán và khóa  
+
+Câu 47: Mối đe dọa "sửa đổi" trong hệ thống thông tin có thể dẫn đến:  
+*A. Hệ thống không hoạt động đúng chức năng  
+B. Dữ liệu được mã hóa  
+C. Dữ liệu được sao lưu  
+D. Dữ liệu được nén  
+
+Câu 48: Các hệ mã mật thường sử dụng kết hợp những kỹ thuật nào?  
+*A. Thay thế và hoán vị  
+B. Nén và mã hóa  
+C. Thay thế và nén  
+D. Hoán vị và phân tích  
+
+Câu 49: Trong thời kỳ Trung cổ ở châu Âu, mật mã học phát triển như thế nào?  
+A. Phát triển mạnh mẽ  
+*B. Không có nhiều tiến bộ  
+C. Đạt đến đỉnh cao khoa học  
+D. Bị cấm sử dụng  
+
+Câu 50: Mục tiêu "tính sẵn sàng" của an toàn bảo mật thông tin đảm bảo điều gì?  
+*A. Dữ liệu luôn sẵn sàng cho người có thẩm quyền  
+B. Dữ liệu được mã hóa  
+C. Dữ liệu không bị sửa đổi  
+D. Dữ liệu được nén  
+
+Câu 51: Trong hệ mã mật, hàm mã hóa (e_k) ánh xạ từ:  
+A. Không gian bản mã sang không gian bản rõ  
+*B. Không gian bản rõ sang không gian bản mã  
+C. Không gian khóa sang không gian bản mã  
+D. Không gian bản rõ sang không gian khóa  
+
+Câu 52: Ai là người đã viết về mật mã học trong tác phẩm "Treatise on the Astrolabe"?  
+*A. Blaise De Vigenere  
+B. Claude Shannon  
+C. Abu al-Kindi  
+D. Roger Bacon  
+
+Câu 53: Một trong các biện pháp ngăn chặn mối đe dọa là:  
+*A. Điều khiển qua chính sách tổ chức  
+B. Tăng dung lượng lưu trữ  
+C. Sao lưu dữ liệu tự động  
+D. Cập nhật phần mềm  
+
+Câu 54: Trong lịch sử mật mã học, ai là những người đầu tiên sử dụng chữ tượng hình như một dạng mã hóa?  
+*A. Người Ai Cập cổ đại  
+B. Người Hy Lạp cổ đại  
+C. Người La Mã  
+D. Người Trung Quốc  
+
+Câu 55: Trong hệ mã mật, khi |C| ≥ |P|, điều này đảm bảo rằng:  
+*A. Mỗi hàm mã hóa là một đơn ánh  
+B. Mỗi hàm mã hóa là một toàn ánh  
+C. Mỗi hàm mã hóa là một hoán vị  
+D. Mỗi hàm mã hóa là ngẫu nhiên  
+
+Câu 56: Mật mã học được ứng dụng chủ yếu trong thời kỳ tiền khoa học để phục vụ:  
+A. Giáo dục  
+*B. Quân sự và ngoại giao  
+C. Thương mại  
+D. Y học  
+
+Câu 57: Theo tài liệu, tài sản của hệ thống thông tin bao gồm:  
+*A. Môi trường làm việc  
+B. Giao diện người dùng  
+C. Tốc độ xử lý  
+D. Dung lượng lưu trữ  
+
+Câu 58: Trong mô hình truyền tin bảo mật, kẻ địch (Enemy) có thể làm gì?  
+*A. Nghe trộm hoặc sửa đổi thông tin  
+B. Tạo kênh truyền an toàn  
+C. Tạo bản rõ  
+D. Tạo khóa công khai  
+
+Câu 59: Mật mã học (cryptography) có nguồn gốc từ tiếng Hy Lạp, trong đó "Crypto" nghĩa là gì?  
+A. Viết  
+*B. Che giấu  
+C. Truyền tin  
+D. Phân tích  
+
+Câu 60: Theo tài liệu, các quá trình encode và decode là gì?  
+A. Các quá trình mã hóa và giải mã  
+*B. Các quá trình biến đổi không khóa  
+C. Các quá trình tạo khóa  
+D. Các quá trình nén dữ liệu

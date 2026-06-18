@@ -1,0 +1,361 @@
+# Multiple Choice Questions for Chapter 4: Digital Signatures and Authentication
+
+Câu 1: Chữ ký số (Digital Signature) chủ yếu được sử dụng để đảm bảo:  
+*A. Tính xác thực và toàn vẹn của thông điệp  
+B. Tính bí mật của thông điệp  
+C. Tính sẵn sàng của hệ thống  
+D. Tính nén dữ liệu  
+
+Câu 2: Trong chữ ký số, khóa bí mật được sử dụng để:  
+*A. Tạo chữ ký  
+B. Xác minh chữ ký  
+C. Mã hóa thông điệp  
+D. Nén thông điệp  
+
+Câu 3: Chữ ký số thường được tạo bằng cách sử dụng:  
+A. Mã hóa đối xứng  
+*B. Hàm băm và mã hóa khóa công khai  
+C. Mã hoán vị  
+D. Phép XOR đơn giản  
+
+Câu 4: Khóa công khai trong chữ ký số được sử dụng để:  
+A. Tạo chữ ký  
+*B. Xác minh chữ ký  
+C. Mã hóa thông điệp  
+D. Tạo hàm băm  
+
+Câu 5: Tính không thể phủ nhận (Non-repudiation) trong chữ ký số đảm bảo:  
+*A. Người gửi không thể chối bỏ việc gửi thông điệp  
+B. Thông điệp luôn được mã hóa  
+C. Thông điệp được nén  
+D. Hệ thống luôn sẵn sàng  
+
+Câu 6: Hàm băm được sử dụng trong chữ ký số để:  
+*A. Tạo bản tóm tắt (digest) của thông điệp  
+B. Mã hóa thông điệp  
+C. Tạo khóa công khai  
+D. Sắp xếp lại thông điệp  
+
+Câu 7: Một thuật toán phổ biến để tạo chữ ký số là:  
+A. AES  
+*B. RSA  
+C. DES  
+D. SHA-1  
+
+Câu 8: Trong xác thực thông điệp, MAC (Message Authentication Code) được tạo bằng:  
+*A. Hàm băm và khóa đối xứng  
+B. Hàm băm và khóa công khai  
+C. Phép XOR và khóa bí mật  
+D. Mã hoán vị và khóa công khai  
+
+Câu 9: MAC được sử dụng để đảm bảo:  
+*A. Tính toàn vẹn và xác thực của thông điệp  
+B. Tính bí mật của thông điệp  
+C. Tính nén của thông điệp  
+D. Tính sẵn sàng của hệ thống  
+
+Câu 10: Sự khác biệt chính giữa chữ ký số và MAC là:  
+A. MAC sử dụng khóa công khai  
+*B. MAC sử dụng khóa đối xứng  
+C. Chữ ký số sử dụng hàm băm  
+D. MAC không đảm bảo toàn vẹn  
+
+Câu 11: Trong xác thực, giao thức Challenge-Response dựa trên:  
+*A. Việc xác minh danh tính bằng cách trả lời thách thức  
+B. Việc mã hóa thông điệp  
+C. Việc nén dữ liệu  
+D. Việc tạo khóa ngẫu nhiên  
+
+Câu 12: Một giao thức xác thực phổ biến là:  
+A. DES  
+*B. Kerberos  
+C. SHA-1  
+D. AES  
+
+Câu 13: Kerberos sử dụng loại mã hóa nào để xác thực?  
+*A. Mã hóa đối xứng  
+B. Mã hóa khóa công khai  
+C. Mã hoán vị  
+D. Mã một lần  
+
+Câu 14: Trong Kerberos, Ticket Granting Service (TGS) cung cấp:  
+*A. Vé (ticket) để truy cập dịch vụ  
+B. Khóa công khai  
+C. Hàm băm  
+D. Thông điệp mã hóa  
+
+Câu 15: Một đặc điểm quan trọng của chữ ký số là:  
+*A. Không thể giả mạo nếu khóa bí mật được giữ an toàn  
+B. Dễ dàng giả mạo  
+C. Không sử dụng hàm băm  
+D. Không đảm bảo toàn vẹn  
+
+Câu 16: Trong xác thực, yếu tố nào không thuộc ba yếu tố cơ bản?  
+A. Thứ bạn biết (Knowledge)  
+B. Thứ bạn có (Possession)  
+*C. Thứ bạn tạo (Creation)  
+D. Thứ bạn là (Inherence)  
+
+Câu 17: Một ví dụ về yếu tố “Thứ bạn biết” trong xác thực là:  
+*A. Mật khẩu  
+B. Thẻ thông minh  
+C. Vân tay  
+D. Chữ ký số  
+
+Câu 18: Xác thực hai yếu tố (Two-Factor Authentication) yêu cầu:  
+*A. Kết hợp hai yếu tố khác nhau  
+B. Hai mật khẩu giống nhau  
+C. Một khóa công khai và một khóa bí mật  
+D. Một hàm băm và một chữ ký  
+
+Câu 19: Trong chữ ký số, thuật toán DSA (Digital Signature Algorithm) dựa trên:  
+*A. Lôgarit rời rạc  
+B. Phân tích số nguyên tố  
+C. Phép XOR  
+D. Mạng Feistel  
+
+Câu 20: SHA-256 thường được sử dụng trong chữ ký số để:  
+*A. Tạo bản tóm tắt thông điệp  
+B. Mã hóa thông điệp  
+C. Tạo khóa công khai  
+D. Nén thông điệp  
+
+Câu 21: Trong xác thực, yếu tố “Thứ bạn là” liên quan đến:  
+*A. Sinh trắc học (Biometrics)  
+B. Mật khẩu  
+C. Thẻ thông minh  
+D. Khóa bí mật  
+
+Câu 22: Một hạn chế của MAC so với chữ ký số là:  
+*A. Không đảm bảo tính không thể phủ nhận  
+B. Không sử dụng hàm băm  
+C. Yêu cầu khóa công khai  
+D. Không đảm bảo toàn vẹn  
+
+Câu 23: Trong Kerberos, Authentication Server (AS) thực hiện:  
+*A. Xác thực người dùng ban đầu  
+B. Cung cấp dịch vụ trực tiếp  
+C. Tạo hàm băm  
+D. Mã hóa thông điệp  
+
+Câu 24: Chữ ký số sử dụng RSA thường bao gồm:  
+*A. Mã hóa bản tóm tắt bằng khóa bí mật  
+B. Mã hóa bản tóm tắt bằng khóa công khai  
+C. Mã hóa thông điệp bằng khóa đối xứng  
+D. Nén thông điệp  
+
+Câu 25: Trong xác thực, giao thức Zero-Knowledge Proof cho phép:  
+*A. Xác minh danh tính mà không tiết lộ thông tin  
+B. Mã hóa thông điệp  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 26: Một ví dụ về giao thức Zero-Knowledge Proof là:  
+A. AES  
+*B. ZKP (Zero-Knowledge Protocol)  
+C. DES  
+D. SHA-1  
+
+Câu 27: Trong chữ ký số, hàm băm phải có tính chất nào?  
+*A. Kháng va chạm (Collision Resistance)  
+B. Có thể đảo ngược  
+C. Tạo đầu ra ngẫu nhiên  
+D. Tùy thuộc vào độ dài khóa  
+
+Câu 28: MAC sử dụng khóa đối xứng để:  
+*A. Tạo mã xác thực thông điệp  
+B. Mã hóa thông điệp  
+C. Tạo chữ ký số  
+D. Nén thông điệp  
+
+Câu 29: Trong Kerberos, vé (ticket) được mã hóa bằng:  
+*A. Khóa của dịch vụ  
+B. Khóa công khai của người dùng  
+C. Khóa của hàm băm  
+D. Khóa ngẫu nhiên  
+
+Câu 30: Một ứng dụng của chữ ký số là:  
+*A. Xác minh nguồn gốc của phần mềm  
+B. Mã hóa dữ liệu  
+C. Nén dữ liệu  
+D. Tạo khóa đối xứng  
+
+Câu 31: Trong xác thực, yếu tố “Thứ bạn có” có thể là:  
+*A. Thẻ thông minh  
+B. Mật khẩu  
+C. Vân tay  
+D. Chữ ký số  
+
+Câu 32: Chữ ký số đảm bảo tính toàn vẹn bằng cách:  
+*A. So sánh bản tóm tắt của thông điệp  
+B. Mã hóa toàn bộ thông điệp  
+C. Sử dụng khóa đối xứng  
+D. Nén thông điệp  
+
+Câu 33: Trong DSA, chữ ký được tạo bằng:  
+*A. Khóa bí mật và hàm băm  
+B. Khóa công khai và hàm băm  
+C. Khóa đối xứng và phép XOR  
+D. Khóa ngẫu nhiên và hoán vị  
+
+Câu 34: Xác thực sinh trắc học dựa trên:  
+*A. Đặc điểm vật lý hoặc hành vi  
+B. Mật khẩu  
+C. Thẻ thông minh  
+D. Khóa công khai  
+
+Câu 35: Một nhược điểm của xác thực sinh trắc học là:  
+*A. Có thể bị giả mạo  
+B. Không sử dụng được với phần mềm  
+C. Yêu cầu khóa công khai  
+D. Không đảm bảo tính xác thực  
+
+Câu 36: Trong Kerberos, Session Key được sử dụng để:  
+*A. Mã hóa giao tiếp giữa người dùng và dịch vụ  
+B. Tạo chữ ký số  
+C. Tạo hàm băm  
+D. Nén dữ liệu  
+
+Câu 37: Chữ ký số không đảm bảo:  
+A. Tính xác thực  
+B. Tính toàn vẹn  
+*C. Tính bí mật  
+D. Tính không thể phủ nhận  
+
+Câu 38: Trong xác thực, giao thức Challenge-Response thường sử dụng:  
+*A. Khóa đối xứng hoặc khóa công khai  
+B. Mã hoán vị  
+C. Phép nén dữ liệu  
+D. Mã một lần  
+
+Câu 39: Một ví dụ về hàm băm được sử dụng trong chữ ký số là:  
+A. AES  
+*B. SHA-256  
+C. DES  
+D. RSA  
+
+Câu 40: Trong Kerberos, Ticket Granting Ticket (TGT) được cấp bởi:  
+*A. Authentication Server (AS)  
+B. Ticket Granting Service (TGS)  
+C. Người dùng  
+D. Dịch vụ  
+
+Câu 41: MAC không thể được sử dụng để:  
+A. Xác minh tính toàn vẹn  
+*B. Đảm bảo tính không thể phủ nhận  
+C. Xác minh tính xác thực  
+D. Ngăn chặn sửa đổi thông điệp  
+
+Câu 42: Trong chữ ký số, bản tóm tắt (digest) được tạo bằng:  
+*A. Hàm băm  
+B. Mã hóa đối xứng  
+C. Mã hóa khóa công khai  
+D. Phép XOR  
+
+Câu 43: Xác thực dựa trên mật khẩu có nhược điểm gì?  
+*A. Dễ bị đoán hoặc đánh cắp  
+B. Không hỗ trợ phần cứng  
+C. Yêu cầu khóa công khai  
+D. Không đảm bảo toàn vẹn  
+
+Câu 44: Trong DSA, chữ ký bao gồm:  
+*A. Một cặp số (r, s)  
+B. Một số duy nhất  
+C. Một chuỗi ngẫu nhiên  
+D. Một bản tóm tắt  
+
+Câu 45: Một giao thức xác thực sử dụng khóa công khai là:  
+A. DES  
+*B. SSL/TLS  
+C. AES  
+D. SHA-1  
+
+Câu 46: Trong xác thực, yếu tố “Thứ bạn là” thường sử dụng:  
+*A. Vân tay hoặc mống mắt  
+B. Mật khẩu  
+C. Thẻ thông minh  
+D. Khóa đối xứng  
+
+Câu 47: Chữ ký số sử dụng RSA hoạt động bằng cách:  
+*A. Mã hóa bản tóm tắt bằng khóa bí mật  
+B. Mã hóa thông điệp bằng khóa công khai  
+C. Tạo MAC bằng khóa đối xứng  
+D. Nén thông điệp  
+
+Câu 48: Trong Kerberos, thời gian sống của vé (ticket) được giới hạn để:  
+*A. Tăng cường bảo mật  
+B. Tăng tốc độ xác thực  
+C. Giảm kích thước vé  
+D. Tăng tính bí mật  
+
+Câu 49: Một ưu điểm của chữ ký số so với MAC là:  
+*A. Đảm bảo tính không thể phủ nhận  
+B. Tốc độ nhanh hơn  
+C. Không yêu cầu hàm băm  
+D. Sử dụng khóa đối xứng  
+
+Câu 50: Trong xác thực, giao thức Zero-Knowledge Proof đảm bảo:  
+*A. Không tiết lộ thông tin bí mật  
+B. Mã hóa thông điệp  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 51: Trong Kerberos, Authentication Server (AS) sử dụng:  
+*A. Khóa đối xứng của người dùng  
+B. Khóa công khai của người dùng  
+C. Hàm băm SHA-256  
+D. Mã hoán vị  
+
+Câu 52: Chữ ký số có thể được sử dụng để:  
+*A. Xác minh tính hợp lệ của chứng chỉ số  
+B. Mã hóa dữ liệu  
+C. Nén dữ liệu  
+D. Tạo khóa đối xứng  
+
+Câu 53: Trong xác thực sinh trắc học, dữ liệu sinh trắc học được lưu trữ dưới dạng:  
+*A. Mẫu (template)  
+B. Hình ảnh gốc  
+C. Chuỗi ngẫu nhiên  
+D. Khóa công khai  
+
+Câu 54: Một nhược điểm của MAC là:  
+*A. Cần chia sẻ khóa đối xứng  
+B. Không sử dụng hàm băm  
+C. Yêu cầu khóa công khai  
+D. Không đảm bảo toàn vẹn  
+
+Câu 55: Trong chữ ký số, nếu khóa bí mật bị lộ, điều gì sẽ xảy ra?  
+*A. Chữ ký có thể bị giả mạo  
+B. Thông điệp bị nén  
+C. Khóa công khai bị vô hiệu  
+D. Hàm băm bị phá  
+
+Câu 56: Giao thức SSL/TLS sử dụng chữ ký số để:  
+*A. Xác minh danh tính máy chủ  
+B. Mã hóa thông điệp  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 57: Trong xác thực, yếu tố “Thứ bạn có” có thể bao gồm:  
+*A. Token xác thực  
+B. Mật khẩu  
+C. Vân tay  
+D. Chữ ký số  
+
+Câu 58: Trong Kerberos, Ticket Granting Service (TGS) cung cấp:  
+*A. Vé để truy cập dịch vụ cụ thể  
+B. Khóa công khai  
+C. Hàm băm  
+D. Mật khẩu người dùng  
+
+Câu 59: Chữ ký số không thể đảm bảo:  
+A. Tính xác thực  
+B. Tính toàn vẹn  
+*C. Tính bí mật của thông điệp  
+D. Tính không thể phủ nhận  
+
+Câu 60: Trong xác thực, giao thức Challenge-Response thường sử dụng:  
+*A. Thách thức ngẫu nhiên và phản hồi dựa trên khóa  
+B. Mã hoán vị  
+C. Phép nén dữ liệu  
+D. Mã một lần

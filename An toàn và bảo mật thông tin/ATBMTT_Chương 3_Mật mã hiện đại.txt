@@ -1,0 +1,361 @@
+# Multiple Choice Questions for Chapter 3: Modern Cryptography
+
+Câu 1: Mật mã hiện đại khác với mật mã cổ điển ở điểm nào?  
+A. Chỉ sử dụng mã thay thế  
+*B. Dựa trên toán học và các thuật toán phức tạp  
+C. Không sử dụng khóa  
+D. Chỉ sử dụng mã hoán vị  
+
+Câu 2: Mật mã khóa đối xứng sử dụng:  
+*A. Cùng một khóa để mã hóa và giải mã  
+B. Hai khóa khác nhau để mã hóa và giải mã  
+C. Không cần khóa  
+D. Một khóa công khai và một khóa bí mật  
+
+Câu 3: Thuật toán DES (Data Encryption Standard) sử dụng khóa có độ dài bao nhiêu bit?  
+A. 128 bit  
+*B. 56 bit  
+C. 64 bit  
+D. 256 bit  
+
+Câu 4: DES hoạt động dựa trên cấu trúc nào?  
+A. Mã hoán vị  
+*B. Mạng Feistel  
+C. Mã thay thế đa bảng  
+D. Phép XOR đơn giản  
+
+Câu 5: Thuật toán AES (Advanced Encryption Standard) hỗ trợ độ dài khóa nào?  
+*A. 128, 192, 256 bit  
+B. 56, 64, 128 bit  
+C. 64, 128, 256 bit  
+D. 128, 256, 512 bit  
+
+Câu 6: AES sử dụng cấu trúc gì để mã hóa?  
+A. Mạng Feistel  
+*B. SPN (Substitution-Permutation Network)  
+C. Mã một lần  
+D. Mã thay thế đơn bảng  
+
+Câu 7: Mật mã khóa công khai được giới thiệu lần đầu tiên bởi ai?  
+A. Claude Shannon  
+*B. Diffie và Hellman  
+C. Abu al-Kindi  
+D. Julius Caesar  
+
+Câu 8: Trong mật mã khóa công khai, khóa công khai được sử dụng để:  
+*A. Mã hóa dữ liệu  
+B. Giải mã dữ liệu  
+C. Tạo hàm băm  
+D. Phân tích tần số  
+
+Câu 9: Thuật toán RSA dựa trên bài toán toán học nào?  
+A. Phép XOR  
+*B. Phân tích số nguyên tố  
+C. Phân tích tần số  
+D. Hoán vị ngẫu nhiên  
+
+Câu 10: Trong RSA, khóa bí mật được sử dụng để:  
+A. Mã hóa dữ liệu  
+*B. Giải mã dữ liệu  
+C. Tạo bản mã ngẫu nhiên  
+D. Nén dữ liệu  
+
+Câu 11: Giao thức Diffie-Hellman được sử dụng chủ yếu để:  
+*A. Trao đổi khóa bí mật  
+B. Mã hóa dữ liệu  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 12: Hàm băm mật mã (Cryptographic Hash Function) có đặc điểm nào?  
+*A. Tạo đầu ra có độ dài cố định  
+B. Tạo đầu ra có độ dài ngẫu nhiên  
+C. Tạo đầu ra giống bản rõ  
+D. Tạo đầu ra có thể giải mã  
+
+Câu 13: Một hàm băm mật mã phải thỏa mãn tính chất nào?  
+A. Có thể đảo ngược  
+*B. Kháng va chạm (Collision Resistance)  
+C. Có độ dài đầu vào cố định  
+D. Cho phép sửa đổi đầu ra  
+
+Câu 14: Thuật toán SHA-1 tạo ra giá trị băm có độ dài bao nhiêu bit?  
+A. 128 bit  
+*B. 160 bit  
+C. 256 bit  
+D. 512 bit  
+
+Câu 15: Chữ ký số (Digital Signature) được sử dụng để đảm bảo:  
+*A. Tính xác thực và toàn vẹn  
+B. Tính bí mật  
+C. Tính sẵn sàng  
+D. Tính nén dữ liệu  
+
+Câu 16: Trong chữ ký số, khóa bí mật được sử dụng để:  
+*A. Tạo chữ ký  
+B. Xác minh chữ ký  
+C. Mã hóa dữ liệu  
+D. Nén dữ liệu  
+
+Câu 17: Thuật toán nào thường được sử dụng để tạo chữ ký số?  
+A. DES  
+*B. RSA  
+C. AES  
+D. SHA-1  
+
+Câu 18: Trong giao thức Diffie-Hellman, bài toán toán học chính là:  
+A. Phân tích số nguyên tố  
+*B. Lôgarit rời rạc  
+C. Phân tích tần số  
+D. Phép XOR  
+
+Câu 19: Mật mã khóa đối xứng có nhược điểm gì so với mật mã khóa công khai?  
+*A. Khó phân phối khóa an toàn  
+B. Tốc độ mã hóa chậm  
+C. Yêu cầu hai khóa khác nhau  
+D. Không hỗ trợ chữ ký số  
+
+Câu 20: DES sử dụng bao nhiêu vòng lặp (round) để mã hóa?  
+A. 8  
+*B. 16  
+C. 32  
+D. 64  
+
+Câu 21: AES sử dụng bao nhiêu vòng lặp cho khóa 128 bit?  
+A. 8  
+*B. 10  
+C. 12  
+D. 14  
+
+Câu 22: Trong RSA, số e (public exponent) phải thỏa mãn điều kiện nào?  
+*A. Là số nguyên tố cùng nguyên với φ(n)  
+B. Là số nguyên tố lớn hơn n  
+C. Là số chẵn  
+D. Là số lẻ bất kỳ  
+
+Câu 23: Hàm băm SHA-256 tạo ra giá trị băm có độ dài:  
+A. 160 bit  
+*B. 256 bit  
+C. 512 bit  
+D. 128 bit  
+
+Câu 24: Trong mật mã khóa công khai, bài toán lôgarit rời rạc được sử dụng trong:  
+A. DES  
+*B. Diffie-Hellman  
+C. AES  
+D. SHA-1  
+
+Câu 25: Chữ ký số đảm bảo tính không thể phủ nhận (Non-repudiation) bằng cách:  
+*A. Xác minh danh tính người gửi  
+B. Mã hóa dữ liệu  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 26: Một hạn chế của DES là:  
+*A. Khóa 56 bit quá ngắn  
+B. Tốc độ mã hóa quá nhanh  
+C. Không hỗ trợ khóa công khai  
+D. Sử dụng mạng SPN  
+
+Câu 27: AES được chọn làm tiêu chuẩn mã hóa bởi tổ chức nào?  
+A. IEEE  
+*B. NIST  
+C. ISO  
+D. IETF  
+
+Câu 28: Trong RSA, số n được tạo ra bằng cách:  
+*A. Nhân hai số nguyên tố lớn  
+B. Cộng hai số nguyên tố  
+C. Chia hai số nguyên tố  
+D. Lũy thừa hai số nguyên tố  
+
+Câu 29: Giao thức Diffie-Hellman không cung cấp:  
+A. Trao đổi khóa  
+*B. Tính xác thực  
+C. Tính bí mật  
+D. Tính toàn vẹn  
+
+Câu 30: Hàm băm mật mã phải đảm bảo tính chất nào?  
+*A. Kháng tiền ảnh (Preimage Resistance)  
+B. Có thể đảo ngược  
+C. Tạo đầu ra ngẫu nhiên  
+D. Tùy thuộc vào độ dài đầu vào  
+
+Câu 31: Thuật toán 3DES (Triple DES) sử dụng:  
+*A. Ba khóa DES liên tiếp  
+B. Một khóa DES duy nhất  
+C. Hai khóa AES  
+D. Một khóa RSA  
+
+Câu 32: Trong mật mã khóa đối xứng, tốc độ mã hóa thường:  
+*A. Nhanh hơn mật mã khóa công khai  
+B. Chậm hơn mật mã khóa công khai  
+C. Tương đương mật mã khóa công khai  
+D. Không phụ thuộc vào loại khóa  
+
+Câu 33: RSA được đặt theo tên của những ai?  
+A. Diffie, Hellman, Shannon  
+*B. Rivest, Shamir, Adleman  
+C. Kindi, Caesar, Bacon  
+D. Feistel, NIST, IEEE  
+
+Câu 34: Trong AES, hàm SubBytes thực hiện:  
+*A. Thay thế ký tự dựa trên S-box  
+B. Hoán vị ký tự  
+C. Phép XOR với khóa  
+D. Nén dữ liệu  
+
+Câu 35: Trong Diffie-Hellman, giá trị g được gọi là:  
+*A. Số nguyên tố cơ số  
+B. Số nguyên tố lớn  
+C. Khóa công khai  
+D. Khóa bí mật  
+
+Câu 36: Hàm băm mật mã thường được sử dụng trong:  
+*A. Xác minh tính toàn vẹn  
+B. Mã hóa dữ liệu  
+C. Tạo khóa công khai  
+D. Nén dữ liệu  
+
+Câu 37: Một nhược điểm của RSA là:  
+*A. Tốc độ mã hóa chậm  
+B. Khóa quá ngắn  
+C. Không hỗ trợ chữ ký số  
+D. Dễ bị phá bằng phân tích tần số  
+
+Câu 38: Trong DES, hàm f trong mạng Feistel sử dụng:  
+A. Phép XOR đơn giản  
+*B. Hàm phi tuyến dựa trên S-box  
+C. Hàm hoán vị tuyến tính  
+D. Hàm nén dữ liệu  
+
+Câu 39: AES sử dụng hàm MixColumns để:  
+*A. Tăng tính khuếch tán  
+B. Tăng tính nén  
+C. Tạo khóa phụ  
+D. Thay thế ký tự  
+
+Câu 40: Trong RSA, φ(n) là:  
+*A. Tổng số nguyên tố nhỏ hơn n  
+B. Tích hai số nguyên tố  
+C. Số nguyên tố lớn nhất  
+D. Lũy thừa của n  
+
+Câu 41: Giao thức Diffie-Hellman dễ bị tấn công nào?  
+*A. Tấn công Man-in-the-Middle  
+B. Tấn công phân tích tần số  
+C. Tấn công va chạm  
+D. Tấn công tiền ảnh  
+
+Câu 42: Chữ ký số sử dụng khóa công khai để:  
+*A. Xác minh chữ ký  
+B. Tạo chữ ký  
+C. Mã hóa dữ liệu  
+D. Nén dữ liệu  
+
+Câu 43: Thuật toán SHA-3 dựa trên cấu trúc nào?  
+A. Mạng Feistel  
+*B. Keccak (Sponge Construction)  
+C. SPN  
+D. Mã một lần  
+
+Câu 44: Trong mật mã khóa đối xứng, việc quản lý khóa gặp khó khăn vì:  
+*A. Cần phân phối khóa an toàn  
+B. Khóa quá dài  
+C. Khóa dễ bị phá  
+D. Khóa không thể tái sử dụng  
+
+Câu 45: Trong RSA, số d (private exponent) được chọn để:  
+*A. Là nghịch đảo modulo của e với φ(n)  
+B. Là số nguyên tố lớn hơn n  
+C. Là số chẵn  
+D. Là số bất kỳ  
+
+Câu 46: Hàm băm MD5 tạo ra giá trị băm có độ dài:  
+*A. 128 bit  
+B. 160 bit  
+C. 256 bit  
+D. 512 bit  
+
+Câu 47: Một ứng dụng của chữ ký số là:  
+*A. Xác minh danh tính người gửi  
+B. Mã hóa dữ liệu  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 48: Trong AES, hàm ShiftRows thực hiện:  
+*A. Dịch chuyển các hàng trong ma trận trạng thái  
+B. Thay thế ký tự  
+C. Phép XOR với khóa  
+D. Nén dữ liệu  
+
+Câu 49: DES dễ bị tấn công nào do khóa ngắn?  
+*A. Tấn công vét cạn (Brute Force)  
+B. Tấn công Man-in-the-Middle  
+C. Tấn công phân tích tần số  
+D. Tấn công va chạm  
+
+Câu 50: Trong Diffie-Hellman, giá trị p là:  
+*A. Số nguyên tố lớn  
+B. Số nguyên bất kỳ  
+C. Khóa công khai  
+D. Khóa bí mật  
+
+Câu 51: Hàm băm mật mã không được sử dụng để:  
+A. Xác minh tính toàn vẹn  
+B. Tạo chữ ký số  
+*C. Mã hóa dữ liệu  
+D. Lưu trữ mật khẩu  
+
+Câu 52: Trong RSA, khóa công khai bao gồm:  
+*A. (e, n)  
+B. (d, n)  
+C. (p, q)  
+D. (φ(n), n)  
+
+Câu 53: Thuật toán 3DES cải thiện DES bằng cách:  
+*A. Sử dụng ba lần mã hóa DES  
+B. Sử dụng khóa 128 bit  
+C. Sử dụng mạng SPN  
+D. Sử dụng phép XOR  
+
+Câu 54: Trong AES, hàm AddRoundKey thực hiện:  
+*A. Phép XOR với khóa phụ  
+B. Thay thế ký tự  
+C. Hoán vị ký tự  
+D. Nén dữ liệu  
+
+Câu 55: Một ưu điểm của mật mã khóa công khai là:  
+*A. Không cần phân phối khóa bí mật  
+B. Tốc độ mã hóa nhanh  
+C. Khóa ngắn hơn  
+D. Dễ bị phá bằng phân tích tần số  
+
+Câu 56: Trong RSA, nếu p và q là hai số nguyên tố, thì n được tính bằng:  
+*A. n = p * q  
+B. n = p + q  
+C. n = p - q  
+D. n = p / q  
+
+Câu 57: Hàm băm SHA-1 hiện nay được coi là:  
+A. An toàn tuyệt đối  
+*B. Không còn an toàn do nguy cơ va chạm  
+C. Tương đương SHA-256  
+D. Tốt hơn SHA-3  
+
+Câu 58: Trong Diffie-Hellman, giá trị trao đổi công khai là:  
+*A. g^a mod p  
+B. g mod p  
+C. a mod p  
+D. p mod g  
+
+Câu 59: Chữ ký số đảm bảo tính toàn vẹn bằng cách:  
+*A. Sử dụng hàm băm và khóa bí mật  
+B. Sử dụng phép XOR  
+C. Sử dụng mã hóa đối xứng  
+D. Sử dụng nén dữ liệu  
+
+Câu 60: Trong AES, số vòng lặp phụ thuộc vào:  
+*A. Độ dài khóa  
+B. Độ dài bản rõ  
+C. Kích thước bản mã  
+D. Tần số ký tự

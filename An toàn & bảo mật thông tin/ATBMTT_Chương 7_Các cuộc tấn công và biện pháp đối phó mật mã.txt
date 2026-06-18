@@ -1,0 +1,361 @@
+# Multiple Choice Questions for Chapter 7: Cryptographic Attacks and Countermeasures
+
+Câu 1: Mục tiêu chính của các cuộc tấn công mật mã là gì?  
+*A. Phá vỡ tính bảo mật của hệ thống mật mã  
+B. Tăng tốc độ mã hóa  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 2: Tấn công vét cạn (Brute Force Attack) là gì?  
+*A. Thử tất cả các khóa có thể để phá mã  
+B. Phân tích tần số ký tự  
+C. Sử dụng văn bản rõ đã chọn  
+D. Tạo khóa công khai  
+
+Câu 3: Tấn công vét cạn hiệu quả nhất đối với hệ mã nào?  
+A. Mã một lần  
+*B. Mã có khóa ngắn  
+C. Mã khóa công khai  
+D. Mã thay thế đa bảng  
+
+Câu 4: Tấn công phân tích tần số (Frequency Analysis Attack) thường được sử dụng để phá:  
+*A. Mã thay thế đơn bảng  
+B. Mã hoán vị  
+C. Mã một lần  
+D. Mã khóa công khai  
+
+Câu 5: Tấn công văn bản rõ đã chọn (Chosen Plaintext Attack) yêu cầu kẻ tấn công:  
+*A. Có quyền truy cập vào văn bản rõ và bản mã tương ứng  
+B. Chỉ có bản mã  
+C. Chỉ có khóa  
+D. Chỉ có hàm băm  
+
+Câu 6: Tấn công Man-in-the-Middle (MITM) nhằm:  
+*A. Chặn và sửa đổi giao tiếp giữa hai bên  
+B. Phân tích tần số ký tự  
+C. Thử tất cả các khóa  
+D. Tạo chữ ký số giả  
+
+Câu 7: Một biện pháp phòng chống tấn công Man-in-the-Middle là:  
+*A. Sử dụng chứng chỉ số và xác thực danh tính  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 8: Tấn công va chạm (Collision Attack) nhắm vào:  
+*A. Hàm băm mật mã  
+B. Mã hóa đối xứng  
+C. Mã hóa khóa công khai  
+D. Mã một lần  
+
+Câu 9: Tấn công tiền ảnh (Preimage Attack) cố gắng:  
+*A. Tìm đầu vào cho hàm băm từ đầu ra đã cho  
+B. Tạo bản mã ngẫu nhiên  
+C. Thử tất cả các khóa  
+D. Phân tích tần số ký tự  
+
+Câu 10: Một biện pháp phòng chống tấn công vét cạn là:  
+*A. Sử dụng khóa dài và phức tạp  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 11: Tấn công dựa trên văn bản mã đã chọn (Chosen Ciphertext Attack) yêu cầu:  
+*A. Quyền truy cập vào bản mã và văn bản rõ tương ứng  
+B. Chỉ khóa công khai  
+C. Chỉ hàm băm  
+D. Chỉ bản rõ  
+
+Câu 12: Tấn công Known Plaintext Attack dựa trên:  
+*A. Văn bản rõ và bản mã đã biết  
+B. Chỉ bản mã  
+C. Chỉ khóa  
+D. Chỉ hàm băm  
+
+Câu 13: Tấn công Side-Channel Attack khai thác:  
+*A. Thông tin rò rỉ từ thiết bị (như thời gian, điện năng)  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 14: Một ví dụ về tấn công Side-Channel là:  
+*A. Phân tích thời gian thực thi thuật toán  
+B. Phân tích tần số ký tự  
+C. Thử tất cả các khóa  
+D. Tạo chữ ký số giả  
+
+Câu 15: Tấn công Replay Attack là gì?  
+*A. Gửi lại dữ liệu đã chặn để lừa hệ thống  
+B. Phân tích tần số ký tự  
+C. Thử tất cả các khóa  
+D. Tạo bản mã ngẫu nhiên  
+
+Câu 16: Một biện pháp phòng chống tấn công Replay là:  
+*A. Sử dụng dấu thời gian (Timestamp) hoặc số thứ tự  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 17: Tấn công vào giao thức Diffie-Hellman thường là:  
+*A. Tấn công Man-in-the-Middle  
+B. Tấn công phân tích tần số  
+C. Tấn công va chạm  
+D. Tấn công vét cạn  
+
+Câu 18: Tấn công Birthday Attack nhắm vào:  
+*A. Hàm băm để tìm va chạm  
+B. Mã hóa đối xứng  
+C. Mã hóa khóa công khai  
+D. Mã một lần  
+
+Câu 19: Tấn công Birthday Attack dựa trên:  
+*A. Xác suất va chạm trong hàm băm  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 20: Một biện pháp phòng chống tấn công Birthday là:  
+*A. Sử dụng hàm băm có đầu ra dài  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 21: Tấn công vào RSA thường dựa trên:  
+*A. Phân tích số nguyên tố của n  
+B. Phân tích tần số ký tự  
+C. Thử tất cả các khóa  
+D. Tạo bản mã ngẫu nhiên  
+
+Câu 22: Một biện pháp phòng chống tấn công vào RSA là:  
+*A. Sử dụng số nguyên tố lớn và khóa dài  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 23: Tấn công vào DES thường là:  
+*A. Tấn công vét cạn do khóa 56 bit ngắn  
+B. Tấn công phân tích tần số  
+C. Tấn công va chạm  
+D. Tấn công tiền ảnh  
+
+Câu 24: Một biện pháp phòng chống tấn công vào DES là:  
+*A. Sử dụng 3DES hoặc AES  
+B. Sử dụng khóa ngắn hơn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 25: Tấn công vào AES thường khó khăn vì:  
+*A. Khóa dài và cấu trúc SPN phức tạp  
+B. Khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 26: Tấn công Dictionary Attack thường được sử dụng để:  
+*A. Phá mật khẩu bằng cách thử danh sách từ  
+B. Phân tích tần số ký tự  
+C. Tạo bản mã ngẫu nhiên  
+D. Thử tất cả các khóa  
+
+Câu 27: Một biện pháp phòng chống tấn công Dictionary là:  
+*A. Sử dụng mật khẩu phức tạp và không phổ biến  
+B. Sử dụng mật khẩu ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 28: Tấn công vào chữ ký số thường nhằm:  
+*A. Giả mạo chữ ký bằng cách phá khóa bí mật  
+B. Phân tích tần số ký tự  
+C. Tạo bản mã ngẫu nhiên  
+D. Thử tất cả các khóa  
+
+Câu 29: Một biện pháp phòng chống tấn công vào chữ ký số là:  
+*A. Bảo vệ khóa bí mật và sử dụng PKI  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 30: Tấn công vào hàm băm SHA-1 thường là:  
+*A. Tấn công va chạm do đầu ra ngắn  
+B. Tấn công phân tích tần số  
+C. Tấn công vét cạn  
+D. Tấn công tiền ảnh  
+
+Câu 31: Một biện pháp phòng chống tấn công vào SHA-1 là:  
+*A. Sử dụng SHA-256 hoặc SHA-3  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 32: Tấn công vào giao thức SSL/TLS có thể là:  
+*A. Tấn công Man-in-the-Middle hoặc tấn công phiên  
+B. Tấn công phân tích tần số  
+C. Tấn công va chạm  
+D. Tấn công vét cạn  
+
+Câu 33: Một biện pháp phòng chống tấn công vào SSL/TLS là:  
+*A. Sử dụng phiên bản TLS mới nhất và chứng chỉ số  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 34: Tấn công vào Kerberos thường nhắm vào:  
+*A. Vé (ticket) hoặc khóa phiên  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 35: Một biện pháp phòng chống tấn công vào Kerberos là:  
+*A. Giới hạn thời gian sống của vé và sử dụng khóa mạnh  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 36: Tấn công Rainbow Table là gì?  
+*A. Sử dụng bảng tra cứu để phá mật khẩu từ hàm băm  
+B. Phân tích tần số ký tự  
+C. Thử tất cả các khóa  
+D. Tạo bản mã ngẫu nhiên  
+
+Câu 37: Một biện pháp phòng chống tấn công Rainbow Table là:  
+*A. Sử dụng muối (Salt) trong hàm băm  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 38: Tấn công vào blockchain thường nhắm vào:  
+*A. Chữ ký số hoặc hàm băm  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 39: Một biện pháp phòng chống tấn công vào blockchain là:  
+*A. Sử dụng hàm băm mạnh và bảo vệ khóa bí mật  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 40: Tấn công vào VPN thường là:  
+*A. Tấn công Man-in-the-Middle hoặc tấn công phiên  
+B. Tấn công phân tích tần số  
+C. Tấn công va chạm  
+D. Tấn công vét cạn  
+
+Câu 41: Một biện pháp phòng chống tấn công vào VPN là:  
+*A. Sử dụng giao thức IPsec hoặc TLS mạnh  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 42: Tấn công vào mật khẩu thường sử dụng:  
+*A. Tấn công Dictionary hoặc Rainbow Table  
+B. Tấn công phân tích tần số  
+C. Tấn công va chạm  
+D. Tấn công tiền ảnh  
+
+Câu 43: Một biện pháp phòng chống tấn công vào mật khẩu là:  
+*A. Sử dụng mật khẩu dài và phức tạp  
+B. Sử dụng mật khẩu ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 44: Tấn công vào mã một lần (One-time Pad) là không thể nếu:  
+*A. Khóa ngẫu nhiên và chỉ dùng một lần  
+B. Khóa được tái sử dụng  
+C. Khóa ngắn hơn bản rõ  
+D. Khóa cố định  
+
+Câu 45: Tấn công vào giao thức IPsec thường nhắm vào:  
+*A. Khóa phiên hoặc xác thực  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 46: Một biện pháp phòng chống tấn công vào IPsec là:  
+*A. Sử dụng khóa mạnh và xác thực danh tính  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 47: Tấn công vào sinh trắc học thường nhắm vào:  
+*A. Dữ liệu mẫu hoặc giả mạo đặc điểm  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 48: Một biện pháp phòng chống tấn công vào sinh trắc học là:  
+*A. Mã hóa dữ liệu sinh trắc học và sử dụng đa yếu tố  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 49: Tấn công vào hàm băm MD5 thường là:  
+*A. Tấn công va chạm do đầu ra ngắn  
+B. Tấn công phân tích tần số  
+C. Tấn công vét cạn  
+D. Tấn công tiền ảnh  
+
+Câu 50: Một biện pháp phòng chống tấn công vào MD5 là:  
+*A. Sử dụng SHA-256 hoặc SHA-3  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 51: Tấn công vào chứng chỉ số thường nhắm vào:  
+*A. Giả mạo chứng chỉ hoặc phá khóa bí mật của CA  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 52: Một biện pháp phòng chống tấn công vào chứng chỉ số là:  
+*A. Sử dụng CRL hoặc OCSP để kiểm tra trạng thái  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 53: Tấn công vào hệ thống thanh toán điện tử thường nhắm vào:  
+*A. Chữ ký số hoặc thông tin xác thực  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 54: Một biện pháp phòng chống tấn công vào thanh toán điện tử là:  
+*A. Sử dụng xác thực đa yếu tố và mã hóa mạnh  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 55: Tấn công vào mã hóa đối xứng thường dựa trên:  
+*A. Khóa ngắn hoặc thuật toán yếu  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 56: Một biện pháp phòng chống tấn công vào mã hóa đối xứng là:  
+*A. Sử dụng AES với khóa dài  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số  
+
+Câu 57: Tấn công vào mã hóa khóa công khai thường nhắm vào:  
+*A. Bài toán toán học cơ bản (như phân tích số nguyên tố)  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 58: Một biện pháp phòng chống tấn công vào mã hóa khóa công khai là:  
+*A. Sử dụng khóa dài và thuật toán mạnh  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã thay thế đơn bảng  
+D. Sử dụng phân tích tần số  
+
+Câu 59: Tấn công vào hệ thống IoT thường nhắm vào:  
+*A. Giao tiếp không an toàn hoặc khóa yếu  
+B. Tần số ký tự  
+C. Khóa công khai  
+D. Bản mã ngẫu nhiên  
+
+Câu 60: Một biện pháp phòng chống tấn công vào IoT là:  
+*A. Sử dụng mã hóa mạnh và xác thực thiết bị  
+B. Sử dụng khóa ngắn  
+C. Sử dụng mã hoán vị  
+D. Sử dụng phân tích tần số

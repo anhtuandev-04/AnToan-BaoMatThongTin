@@ -1,0 +1,361 @@
+# Multiple Choice Questions for Chapter 2: Classical Cryptography
+
+Câu 1: Mã Caesar là một dạng của mã gì?\
+A. Mã hoán vị\
+\*B. Mã thay thế đơn bảng\
+C. Mã thay thế đa bảng\
+D. Mã một lần
+
+Câu 2: Trong mã Caesar, mỗi ký tự trong bản rõ được thay thế bằng ký tự cách nó bao nhiêu vị trí trong bảng chữ cái?\
+A. Một số ngẫu nhiên\
+\*B. Một số cố định\
+C. Một số thay đổi theo vị trí\
+D. Một số dựa trên khóa công khai
+
+Câu 3: Độ dịch chuyển (shift) trong mã Caesar có thể có bao nhiêu giá trị khả thi trong bảng chữ cái 26 ký tự?\
+A. 24\
+B. 25\
+\*C. 26\
+D. 27
+
+Câu 4: Mã Caesar có thể bị phá bằng phương pháp nào?\
+\*A. Phân tích tần số \
+B. Tạo khóa ngẫu nhiên\
+C. Sắp xếp lại bản mã\
+D. Nén dữ liệu
+
+Câu 5: Mã thay thế đơn bảng (Monoalphabetic Substitution Cipher) sử dụng:\
+A. Nhiều bảng chữ cái khác nhau\
+\*B. Một ánh xạ cố định giữa bản rõ và bản mã\
+C. Một khóa thay đổi theo thời gian\
+D. Một hoán vị ngẫu nhiên
+
+Câu 6: Số lượng ánh xạ có thể có trong mã thay thế đơn bảng với bảng chữ cái 26 ký tự là:\
+A. 26\
+B. 26^2\
+\*C. 26!\
+D. 2^26
+
+Câu 7: Mã thay thế đơn bảng dễ bị phá bằng phương pháp nào?\
+A. Sắp xếp lại bản mã\
+\*B. Phân tích tần số\
+C. Tạo khóa công khai\
+D. Nén bản mã
+
+Câu 8: Ai là người đã phát triển phương pháp phân tích tần số để phá mã thay thế đơn bảng?\
+A. Julius Caesar\
+B. Claude Shannon\
+\*C. Abu al-Kindi\
+D. Blaise de Vigenère
+
+Câu 9: Mã thay thế đa bảng (Polyalphabetic Substitution Cipher) sử dụng:\
+A. Một ánh xạ cố định\
+\*B. Nhiều bảng chữ cái thay thế\
+C. Một khóa ngẫu nhiên\
+D. Một hoán vị cố định
+
+Câu 10: Mã Vigenère sử dụng kỹ thuật gì để mã hóa?\
+A. Hoán vị ký tự\
+\*B. Thay thế đa bảng với khóa tuần hoàn\
+C. Thay thế đơn bảng\
+D. Nén dữ liệu
+
+Câu 11: Trong mã Vigenère, khóa được sử dụng như thế nào?\
+A. Để nén bản rõ\
+\*B. Để xác định độ dịch chuyển cho mỗi ký tự\
+C. Để sắp xếp lại bản rõ\
+D. Để tạo bản mã ngẫu nhiên
+
+Câu 12: Phương pháp phá mã Vigenère dựa trên việc xác định:\
+A. Độ dài bản mã\
+\*B. Độ dài khóa\
+C. Số lượng ký tự trong bản rõ\
+D. Tần số xuất hiện của bản mã
+
+Câu 13: Kỹ thuật nào thường được sử dụng để tìm độ dài khóa trong mã Vigenère?\
+A. Phân tích tần số\
+\*B. Phương pháp Kasiski\
+C. Phương pháp hoán vị\
+D. Phương pháp nén
+
+Câu 14: Mã một lần (One-time Pad) được coi là an toàn tuyệt đối nếu:\
+\*A. Khóa dài bằng bản rõ và chỉ dùng một lần\
+B. Khóa ngắn hơn bản rõ\
+C. Khóa được tái sử dụng\
+D. Khóa được tạo ngẫu nhiên
+
+Câu 15: Mã một lần sử dụng phép toán nào để mã hóa?\
+A. Phép cộng modulo\
+B. Phép nhân modulo\
+\*C. Phép XOR\
+D. Phép trừ modulo
+
+Câu 16: Hạn chế chính của mã một lần là gì?\
+A. Quá phức tạp để triển khai\
+\*B. Khó tạo và phân phối khóa an toàn\
+C. Dễ bị phá bằng phân tích tần số\
+D. Không hỗ trợ bản rõ dài
+
+Câu 17: Mã hoán vị (Transposition Cipher) hoạt động bằng cách:\
+A. Thay thế ký tự bằng ký hiệu khác\
+\*B. Sắp xếp lại vị trí các ký tự trong bản rõ\
+C. Nén dữ liệu\
+D. Tạo khóa ngẫu nhiên
+
+Câu 18: Một ví dụ điển hình của mã hoán vị là:\
+A. Mã Caesar\
+B. Mã Vigenère\
+\*C. Mã hàng rào (Rail Fence Cipher)\
+D. Mã một lần
+
+Câu 19: Trong mã hàng rào (Rail Fence Cipher), bản rõ được viết theo hình:\
+A. Hình vuông\
+\*B. Hình zig-zag\
+C. Hình tròn\
+D. Hình chữ nhật
+
+Câu 20: Mã hoán vị cột (Columnar Transposition Cipher) sử dụng:\
+A. Một bảng chữ cái thay thế\
+\*B. Một ma trận để sắp xếp lại ký tự\
+C. Một khóa ngẫu nhiên\
+D. Một phép toán XOR
+
+Câu 21: Phương pháp phá mã hoán vị thường dựa trên:\
+A. Phân tích tần số\
+\*B. Xác định cấu trúc hoán vị\
+C. Tạo khóa ngẫu nhiên\
+D. Nén bản mã
+
+Câu 22: Mã Caesar có thể được coi là một trường hợp đặc biệt của mã nào?\
+A. Mã hoán vị\
+B. Mã một lần\
+\*C. Mã thay thế đơn bảng\
+D. Mã thay thế đa bảng
+
+Câu 23: Trong mã Vigenère, bảng chữ cái Vigenère được sử dụng để:\
+A. Sắp xếp lại bản rõ\
+\*B. Thực hiện thay thế dựa trên khóa\
+C. Tạo khóa ngẫu nhiên\
+D. Nén bản mã
+
+Câu 24: Độ dài khóa trong mã Vigenère ảnh hưởng đến:\
+A. Kích thước bản mã\
+\*B. Độ khó của việc phá mã\
+C. Tần số xuất hiện của ký tự\
+D. Độ dài bản rõ
+
+Câu 25: Phương pháp phân tích tần số hoạt động tốt nhất với loại mã nào?\
+A. Mã hoán vị\
+\*B. Mã thay thế đơn bảng\
+C. Mã một lần\
+D. Mã thay thế đa bảng
+
+Câu 26: Trong mã một lần, nếu khóa được tái sử dụng, điều gì sẽ xảy ra?\
+A. Mã vẫn an toàn tuyệt đối\
+\*B. Mã trở nên dễ bị phá\
+C. Bản mã trở nên ngắn hơn\
+D. Bản rõ bị nén
+
+Câu 27: Mã hoán vị cột sử dụng khóa để:\
+A. Thay thế ký tự\
+\*B. Xác định thứ tự các cột trong ma trận\
+C. Tạo bản mã ngẫu nhiên\
+D. Nén dữ liệu
+
+Câu 28: Trong lịch sử, mã Caesar được sử dụng chủ yếu trong:\
+A. Thương mại\
+\*B. Quân sự\
+C. Giáo dục\
+D. Y học
+
+Câu 29: Mã thay thế đơn bảng có nhược điểm gì so với mã thay thế đa bảng?\
+A. Khó triển khai\
+\*B. Dễ bị phá bằng phân tích tần số\
+C. Yêu cầu khóa dài hơn\
+D. Không hỗ trợ bản rõ dài
+
+Câu 30: Phương pháp Kasiski tìm độ dài khóa bằng cách phân tích:\
+A. Tần số xuất hiện của ký tự\
+\*B. Các chuỗi lặp lại trong bản mã\
+C. Độ dài bản rõ\
+D. Kích thước bảng chữ cái
+
+Câu 31: Mã một lần được phát minh vào khoảng thời gian nào?\
+A. Thế kỷ 15\
+B. Thế kỷ 18\
+\*C. Thế kỷ 20\
+D. Thế kỷ 10
+
+Câu 32: Trong mã hàng rào, số "rail" (hàng) ảnh hưởng đến:\
+A. Độ dài khóa\
+\*B. Mức độ hoán vị của bản rõ\
+C. Tần số xuất hiện của ký tự\
+D. Kích thước bản mã
+
+Câu 33: Mã Vigenère được cải tiến từ mã nào?\
+A. Mã Caesar\
+B. Mã một lần\
+\*C. Mã thay thế đa bảng\
+D. Mã hoán vị
+
+Câu 34: Trong mã thay thế đa bảng, mỗi ký tự trong bản rõ được mã hóa bằng:\
+A. Một ánh xạ cố định\
+\*B. Một bảng chữ cái khác nhau\
+C. Một phép toán XOR\
+D. Một hoán vị ngẫu nhiên
+
+Câu 35: Mã hoán vị cột có thể bị phá bằng cách:\
+A. Phân tích tần số\
+\*B. Thử các hoán vị khác nhau của cột\
+C. Tạo khóa ngẫu nhiên\
+D. Nén bản mã
+
+Câu 36: Mã Caesar có thể được biểu diễn toán học bằng:\
+\*A. Phép cộng modulo\
+B. Phép nhân modulo\
+C. Phép XOR\
+D. Phép trừ modulo
+
+Câu 37: Trong mã Vigenère, nếu khóa có độ dài n, thì bản rõ được chia thành:\
+A. n nhóm ngẫu nhiên\
+\*B. n nhóm tuần hoàn\
+C. n nhóm không liên quan\
+D. n nhóm nén
+
+Câu 38: Mã một lần yêu cầu khóa phải:\
+A. Ngắn hơn bản rõ\
+\*B. Dài bằng hoặc dài hơn bản rõ\
+C. Được tái sử dụng nhiều lần\
+D. Là một chuỗi cố định
+
+Câu 39: Mã thay thế đơn bảng sử dụng bảng chữ cái:\
+\*A. Cố định cho toàn bộ bản rõ\
+B. Thay đổi cho mỗi ký tự\
+C. Ngẫu nhiên cho mỗi bản rõ\
+D. Dựa trên độ dài khóa
+
+Câu 40: Phương pháp phá mã Vigenère thường yêu cầu:\
+A. Chỉ phân tích tần số\
+\*B. Kết hợp phương pháp Kasiski và phân tích tần số\
+C. Chỉ phương pháp hoán vị\
+D. Chỉ nén bản mã
+
+Câu 41: Trong mã hoán vị, bản mã có cùng:\
+A. Độ dài khóa với bản rõ\
+\*B. Tần số ký tự với bản rõ\
+C. Bảng chữ cái với bản rõ\
+D. Kích thước với khóa
+
+Câu 42: Mã Caesar có bao nhiêu khóa khả thi với bảng chữ cái 26 ký tự?\
+A. 24\
+\*B. 26\
+C. 25\
+D. 27
+
+Câu 43: Mã Vigenère sử dụng bảng chữ cái Vigenère có kích thước:\
+A. 26x26 \*\
+B. 26x1\
+C. 1x26\
+D. 26x2
+
+Câu 44: Mã một lần được coi là an toàn tuyệt đối vì:\
+A. Nó sử dụng bảng chữ cái phức tạp\
+\*B. Khóa là ngẫu nhiên và chỉ dùng một lần\
+C. Nó sử dụng hoán vị\
+D. Nó nén dữ liệu
+
+Câu 45: Trong mã hoán vị cột, bản rõ được viết vào ma trận theo:\
+A. Hàng ngẫu nhiên\
+\*B. Hàng theo thứ tự\
+C. Cột ngẫu nhiên\
+D. Cột theo thứ tự ngược
+
+Câu 46: Mã thay thế đa bảng cải thiện an toàn so với mã thay thế đơn bảng bằng cách:\
+A. Sử dụng hoán vị\
+\*B. Sử dụng nhiều bảng chữ cái thay thế\
+C. Sử dụng phép XOR\
+D. Sử dụng nén dữ liệu
+
+Câu 47: Phương pháp phân tích tần số dựa trên:\
+\*A. Tần số xuất hiện của ký tự trong ngôn ngữ\
+B. Độ dài của bản mã\
+C. Kích thước của khóa\
+D. Số lượng ký tự trong bản rõ
+
+Câu 48: Mã hàng rào (Rail Fence Cipher) có độ an toàn:\
+A. Rất cao\
+\*B. Thấp, dễ bị phá\
+C. Tương đương mã một lần\
+D. Tương đương mã Vigenère
+
+Câu 49: Trong mã Vigenère, nếu khóa là "KEY", thì ký tự đầu tiên của bản rõ được mã hóa bằng:\
+\*A. Ký tự "K" trong bảng Vigenère\
+B. Ký tự "E" trong bảng Vigenère\
+C. Ký tự "Y" trong bảng Vigenère\
+D. Ký tự ngẫu nhiên
+
+Câu 50: Mã một lần sử dụng khóa ngẫu nhiên để:\
+A. Sắp xếp lại bản rõ\
+\*B. Che giấu hoàn toàn bản rõ\
+C. Nén bản rõ\
+D. Thay thế ký tự
+
+Câu 51: Mã hoán vị cột yêu cầu khóa để:\
+A. Thay thế ký tự\
+\*B. Xác định thứ tự đọc các cột\
+C. Tạo bảng chữ cái mới\
+D. Nén bản mã
+
+Câu 52: Trong lịch sử, mã Vigenère được sử dụng rộng rãi vào:\
+A. Thế kỷ 10\
+\*B. Thế kỷ 16\
+C. Thế kỷ 20\
+D. Thế kỷ 5
+
+Câu 53: Mã thay thế đơn bảng có thể bị phá trong thời gian:\
+A. Vô hạn\
+\*B. Ngắn nếu sử dụng phân tích tần số\
+C. Dài nếu không có khóa\
+D. Không thể phá
+
+Câu 54: Phương pháp Kasiski tìm độ dài khóa dựa trên:\
+A. Tần số ký tự\
+\*B. Khoảng cách giữa các chuỗi lặp lại\
+C. Độ dài bản rõ\
+D. Kích thước bảng chữ cái
+
+Câu 55: Mã một lần không thể bị phá nếu:\
+\*A. Khóa là ngẫu nhiên và chỉ dùng một lần\
+B. Khóa được tái sử dụng\
+C. Khóa ngắn hơn bản rõ\
+D. Khóa là một chuỗi cố định
+
+Câu 56: Trong mã hàng rào, bản mã được tạo bằng cách:\
+A. Thay thế ký tự\
+\*B. Đọc các ký tự theo thứ tự zig-zag\
+C. Nén dữ liệu\
+D. Tạo khóa ngẫu nhiên
+
+Câu 57: Mã Caesar có nhược điểm gì?\
+A. Quá phức tạp để triển khai\
+\*B. Dễ bị phá bằng thử tất cả các khóa\
+C. Không hỗ trợ bản rõ dài\
+D. Yêu cầu khóa ngẫu nhiên
+
+Câu 58: Mã Vigenère được coi là an toàn hơn mã Caesar vì:\
+A. Nó sử dụng hoán vị\
+\*B. Nó sử dụng nhiều bảng chữ cái\
+C. Nó sử dụng phép XOR\
+D. Nó nén dữ liệu
+
+Câu 59: Trong mã hoán vị, tần số ký tự của bản mã:\
+A. Thay đổi so với bản rõ\
+\*B. Giống bản rõ\
+C. Ngẫu nhiên\
+D. Bị nén
+
+Câu 60: Mã thay thế đa bảng có thể bị phá bằng cách:\
+A. Chỉ phân tích tần số\
+\*B. Kết hợp phân tích tần số và xác định độ dài khóa\
+C. Chỉ hoán vị cột\
+D. Chỉ nén bản mã

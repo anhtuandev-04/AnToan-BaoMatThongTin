@@ -1,0 +1,361 @@
+# Multiple Choice Questions for Chapter 5: Key Management and Cryptographic Protocols
+
+Câu 1: Quản lý khóa (Key Management) trong mật mã học bao gồm:  
+*A. Tạo, phân phối, lưu trữ và hủy khóa  
+B. Chỉ tạo và phân phối khóa  
+C. Chỉ lưu trữ và hủy khóa  
+D. Chỉ mã hóa và giải mã khóa  
+
+Câu 2: Mục tiêu chính của quản lý khóa là đảm bảo:  
+*A. Tính an toàn và hiệu quả của khóa  
+B. Tính nén của dữ liệu  
+C. Tính sẵn sàng của thông điệp  
+D. Tính toàn vẹn của bản mã  
+
+Câu 3: Trong mật mã khóa đối xứng, khó khăn lớn nhất trong quản lý khóa là:  
+*A. Phân phối khóa an toàn  
+B. Tạo khóa ngẫu nhiên  
+C. Lưu trữ khóa công khai  
+D. Hủy khóa sau khi sử dụng  
+
+Câu 4: Giao thức Diffie-Hellman được sử dụng để:  
+*A. Trao đổi khóa bí mật qua kênh không an toàn  
+B. Mã hóa thông điệp  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 5: Trong Diffie-Hellman, bài toán toán học chính là:  
+*A. Lôgarit rời rạc  
+B. Phân tích số nguyên tố  
+C. Phép XOR  
+D. Mạng Feistel  
+
+Câu 6: Trong giao thức Diffie-Hellman, giá trị g được gọi là:  
+*A. Số nguyên tố cơ số  
+B. Khóa bí mật  
+C. Khóa công khai  
+D. Số nguyên tố lớn  
+
+Câu 7: Giao thức Diffie-Hellman dễ bị tấn công nào?  
+*A. Tấn công Man-in-the-Middle  
+B. Tấn công phân tích tần số  
+C. Tấn công va chạm  
+D. Tấn công vét cạn  
+
+Câu 8: Hạ tầng khóa công khai (PKI) bao gồm thành phần nào?  
+*A. Cơ quan cấp chứng chỉ (CA), chứng chỉ số, và hệ thống quản lý khóa  
+B. Chỉ cơ quan cấp chứng chỉ (CA)  
+C. Chỉ chứng chỉ số  
+D. Chỉ hệ thống mã hóa đối xứng  
+
+Câu 9: Cơ quan cấp chứng chỉ (Certificate Authority - CA) có vai trò:  
+*A. Cấp và quản lý chứng chỉ số  
+B. Tạo khóa đối xứng  
+C. Mã hóa thông điệp  
+D. Nén dữ liệu  
+
+Câu 10: Chứng chỉ số (Digital Certificate) chứa thông tin gì?  
+*A. Khóa công khai và danh tính của chủ thể  
+B. Khóa bí mật và danh tính của CA  
+C. Hàm băm và khóa đối xứng  
+D. Thông điệp mã hóa và khóa công khai  
+
+Câu 11: Giao thức SSL/TLS được sử dụng để:  
+*A. Bảo mật giao tiếp trên Internet  
+B. Tạo chữ ký số  
+C. Nén dữ liệu  
+D. Tạo khóa đối xứng  
+
+Câu 12: Trong SSL/TLS, giai đoạn Handshake thực hiện:  
+*A. Trao đổi khóa và xác thực danh tính  
+B. Mã hóa thông điệp  
+C. Tạo hàm băm  
+D. Hủy khóa  
+
+Câu 13: Giao thức IPsec được sử dụng để:  
+*A. Bảo mật giao tiếp ở tầng mạng  
+B. Tạo chữ ký số  
+C. Nén dữ liệu  
+D. Tạo khóa công khai  
+
+Câu 14: Trong IPsec, chế độ Transport bảo vệ:  
+*A. Chỉ phần dữ liệu của gói tin  
+B. Toàn bộ gói tin  
+C. Chỉ phần tiêu đề của gói tin  
+D. Chỉ khóa đối xứng  
+
+Câu 15: Trong IPsec, chế độ Tunnel bảo vệ:  
+*A. Toàn bộ gói tin, bao gồm tiêu đề  
+B. Chỉ phần dữ liệu  
+C. Chỉ khóa công khai  
+D. Chỉ hàm băm  
+
+Câu 16: Giao thức Kerberos được sử dụng để:  
+*A. Xác thực và cấp vé dịch vụ  
+B. Mã hóa thông điệp  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 17: Trong Kerberos, Ticket Granting Ticket (TGT) được cấp bởi:  
+*A. Authentication Server (AS)  
+B. Ticket Granting Service (TGS)  
+C. Người dùng  
+D. Dịch vụ  
+
+Câu 18: Trong quản lý khóa, khóa phiên (Session Key) được sử dụng để:  
+*A. Mã hóa giao tiếp tạm thời  
+B. Tạo chứng chỉ số  
+C. Tạo hàm băm  
+D. Lưu trữ khóa lâu dài  
+
+Câu 19: Một yêu cầu quan trọng của khóa trong mật mã học là:  
+*A. Phải được tạo ngẫu nhiên và đủ dài  
+B. Phải cố định và ngắn  
+C. Phải được tái sử dụng nhiều lần  
+D. Phải dễ đoán  
+
+Câu 20: Trong PKI, chứng chỉ số có thể bị thu hồi bởi:  
+*A. Certificate Revocation List (CRL)  
+B. Khóa đối xứng  
+C. Hàm băm  
+D. Giao thức SSL/TLS  
+
+Câu 21: Giao thức SSL/TLS sử dụng loại mã hóa nào trong giai đoạn truyền dữ liệu?  
+*A. Mã hóa đối xứng  
+B. Mã hóa khóa công khai  
+C. Mã hoán vị  
+D. Mã một lần  
+
+Câu 22: Trong Diffie-Hellman, giá trị p là:  
+*A. Số nguyên tố lớn  
+B. Số nguyên bất kỳ  
+C. Khóa công khai  
+D. Khóa bí mật  
+
+Câu 23: Một nhược điểm của quản lý khóa đối xứng là:  
+*A. Cần phân phối khóa qua kênh an toàn  
+B. Tốc độ mã hóa chậm  
+C. Không hỗ trợ chữ ký số  
+D. Không sử dụng hàm băm  
+
+Câu 24: Trong PKI, khóa công khai được xác minh thông qua:  
+*A. Chứng chỉ số  
+B. Khóa đối xứng  
+C. Hàm băm  
+D. Giao thức trao đổi khóa  
+
+Câu 25: Giao thức IPsec sử dụng giao thức nào để đảm bảo tính toàn vẹn?  
+*A. AH (Authentication Header)  
+B. ESP (Encapsulating Security Payload)  
+C. SSL/TLS  
+D. Kerberos  
+
+Câu 26: Trong Kerberos, Session Key được mã hóa bằng:  
+*A. Khóa của người dùng và dịch vụ  
+B. Khóa công khai của CA  
+C. Hàm băm SHA-256  
+D. Khóa ngẫu nhiên  
+
+Câu 27: Một ưu điểm của PKI là:  
+*A. Xác minh danh tính qua chứng chỉ số  
+B. Tốc độ mã hóa nhanh hơn mã đối xứng  
+C. Không cần khóa công khai  
+D. Không cần CA  
+
+Câu 28: Trong SSL/TLS, chứng chỉ số được sử dụng để:  
+*A. Xác minh danh tính máy chủ  
+B. Mã hóa thông điep  
+C. Tạo khóa đối xứng  
+D. Nén dữ liệu  
+
+Câu 29: Giao thức Diffie-Hellman không cung cấp:  
+*A. Tính xác thực  
+B. Tính bí mật  
+C. Tính toàn vẹn  
+D. Trao đổi khóa  
+
+Câu 30: Trong quản lý khóa, việc hủy khóa (Key Revocation) được thực hiện khi:  
+*A. Khóa bị lộ hoặc hết hạn  
+B. Khóa được tái sử dụng  
+C. Khóa được mã hóa  
+D. Khóa được nén  
+
+Câu 31: Trong IPsec, ESP (Encapsulating Security Payload) cung cấp:  
+*A. Tính bí mật và toàn vẹn  
+B. Chỉ tính toàn vẹn  
+C. Chỉ tính xác thực  
+D. Chỉ tính nén  
+
+Câu 32: Trong Kerberos, Authentication Server (AS) sử dụng:  
+*A. Khóa đối xứng của người dùng  
+B. Khóa công khai của người dùng  
+C. Hàm băm SHA-256  
+D. Mã hoán vị  
+
+Câu 33: Chứng chỉ số trong PKI thường chứa:  
+*A. Khóa công khai và chữ ký của CA  
+B. Khóa bí mật và chữ ký của người dùng  
+C. Hàm băm và khóa đối xứng  
+D. Thông điệp mã hóa và khóa ngẫu nhiên  
+
+Câu 34: Trong SSL/TLS, giai đoạn Handshake sử dụng:  
+*A. Mã hóa khóa công khai để trao đổi khóa  
+B. Mã hóa đối xứng để trao đổi khóa  
+C. Mã hoán vị để xác thực  
+D. Mã một lần để nén  
+
+Câu 35: Trong quản lý khóa, khóa chính (Master Key) được sử dụng để:  
+*A. Tạo các khóa phiên  
+B. Mã hóa thông điệp  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 36: Giao thức IPsec hoạt động ở tầng nào trong mô hình OSI?  
+*A. Tầng mạng  
+B. Tầng ứng dụng  
+C. Tầng liên kết dữ liệu  
+D. Tầng giao vận  
+
+Câu 37: Trong PKI, CRL (Certificate Revocation List) được sử dụng để:  
+*A. Liệt kê các chứng chỉ đã bị thu hồi  
+B. Tạo chứng chỉ mới  
+C. Mã hóa thông điệp  
+D. Tạo khóa đối xứng  
+
+Câu 38: Trong Diffie-Hellman, giá trị g^a mod p được gọi là:  
+*A. Giá trị công khai  
+B. Khóa bí mật  
+C. Số nguyên tố  
+D. Hàm băm  
+
+Câu 39: Một yêu cầu của khóa đối xứng là:  
+*A. Phải được phân phối an toàn  
+B. Phải được tái sử dụng nhiều lần  
+C. Phải ngắn hơn thông điệp  
+D. Phải dễ đoán  
+
+Câu 40: Trong SSL/TLS, khóa phiên được tạo bằng:  
+*A. Giao thức trao đổi khóa (như Diffie-Hellman)  
+B. Hàm băm SHA-256  
+C. Mã hoán vị  
+D. Mã một lần  
+
+Câu 41: Trong Kerberos, Ticket Granting Service (TGS) cung cấp:  
+*A. Vé để truy cập dịch vụ cụ thể  
+B. Khóa công khai  
+C. Hàm băm  
+D. Mật khẩu người dùng  
+
+Câu 42: Giao thức IPsec sử dụng AH để:  
+A. Mã hóa dữ liệu  
+*B. Đảm bảo tính toàn vẹn và xác thực  
+C. Nén dữ liệu  
+D. Tạo khóa phiên  
+
+Câu 43: Trong PKI, chứng chỉ số được cấp bởi:  
+*A. Cơ quan cấp chứng chỉ (CA)  
+B. Người dùng  
+C. Dịch vụ xác thực  
+D. Hệ thống mã hóa  
+
+Câu 44: Trong SSL/TLS, xác thực máy chủ thường sử dụng:  
+*A. Chứng chỉ số  
+B. Khóa đối xứng  
+C. Hàm băm  
+D. Mã hoán vị  
+
+Câu 45: Trong quản lý khóa, khóa công khai được phân phối thông qua:  
+*A. Chứng chỉ số  
+B. Kênh đối xứng  
+C. Hàm băm  
+D. Giao thức Kerberos  
+
+Câu 46: Giao thức Diffie-Hellman sử dụng:  
+*A. Số nguyên tố và cơ số để trao đổi khóa  
+B. Hàm băm để xác thực  
+C. Mã hóa đối xứng để trao đổi khóa  
+D. Mã hoán vị để tạo khóa  
+
+Câu 47: Trong IPsec, chế độ Tunnel thường được sử dụng trong:  
+*A. VPN (Virtual Private Network)  
+B. Xác thực người dùng  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 48: Trong Kerberos, thời gian sống của vé (ticket) được giới hạn để:  
+*A. Tăng cường bảo mật  
+B. Tăng tốc độ xác thực  
+C. Giảm kích thước vé  
+D. Tăng tính bí mật  
+
+Câu 49: Trong PKI, chữ ký của CA trên chứng chỉ số đảm bảo:  
+*A. Tính xác thực của chứng chỉ  
+B. Tính bí mật của khóa công khai  
+C. Tính nén của chứng chỉ  
+D. Tính sẵn sàng của CA  
+
+Câu 50: Trong SSL/TLS, giao thức Handshake sử dụng:  
+*A. Chứng chỉ số để xác minh danh tính  
+B. Mã hóa đối xứng để xác minh  
+C. Mã hoán vị để trao đổi khóa  
+D. Mã một lần để nén  
+
+Câu 51: Trong quản lý khóa, khóa phiên thường có:  
+*A. Thời gian sống ngắn  
+B. Thời gian sống vô hạn  
+C. Độ dài cố định  
+D. Tính dễ đoán  
+
+Câu 52: Giao thức IPsec sử dụng ESP để:  
+*A. Cung cấp tính bí mật, toàn vẹn và xác thực  
+B. Chỉ cung cấp tính toàn vẹn  
+C. Chỉ cung cấp tính xác thực  
+D. Chỉ cung cấp tính nén  
+
+Câu 53: Trong Diffie-Hellman, khóa bí mật chung được tạo bằng:  
+*A. g^(ab) mod p  
+B. g^a mod p  
+C. p^a mod g  
+D. a^b mod p  
+
+Câu 54: Trong PKI, OCSP (Online Certificate Status Protocol) được sử dụng để:  
+*A. Kiểm tra trạng thái thu hồi của chứng chỉ  
+B. Tạo chứng chỉ mới  
+C. Mã hóa thông điệp  
+D. Tạo khóa đối xứng  
+
+Câu 55: Trong Kerberos, vé (ticket) được sử dụng để:  
+*A. Xác thực với dịch vụ  
+B. Tạo khóa công khai  
+C. Tạo hàm băm  
+D. Nén dữ liệu  
+
+Câu 56: Trong SSL/TLS, giai đoạn Record Protocol thực hiện:  
+*A. Mã hóa và bảo vệ dữ liệu truyền  
+B. Trao đổi khóa  
+C. Tạo chứng chỉ số  
+D. Tạo hàm băm  
+
+Câu 57: Trong quản lý khóa, việc lưu trữ khóa an toàn yêu cầu:  
+*A. Sử dụng phần cứng bảo mật (HSM)  
+B. Lưu trữ trên máy chủ công khai  
+C. Sử dụng khóa ngắn  
+D. Tái sử dụng khóa nhiều lần  
+
+Câu 58: Giao thức IPsec hỗ trợ:  
+*A. Bảo mật ở tầng mạng  
+B. Bảo mật ở tầng ứng dụng  
+C. Bảo mật ở tầng liên kết dữ liệu  
+D. Bảo mật ở tầng giao vận  
+
+Câu 59: Trong Diffie-Hellman, giá trị a và b là:  
+*A. Khóa bí mật của hai bên  
+B. Khóa công khai của hai bên  
+C. Số nguyên tố lớn  
+D. Hàm băm  
+
+Câu 60: Trong PKI, chứng chỉ số có thể được sử dụng để:  
+*A. Xác minh danh tính và mã hóa thông điệp  
+B. Tạo khóa đối xứng  
+C. Nén dữ liệu  
+D. Tạo hàm băm

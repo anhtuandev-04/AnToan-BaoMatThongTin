@@ -1,0 +1,361 @@
+# Multiple Choice Questions for Chapter 6: Applications of Cryptography
+
+Câu 1: Mật mã học được ứng dụng trong lĩnh vực nào để bảo vệ giao tiếp trên Internet?  
+*A. SSL/TLS  
+B. Mã hoán vị  
+C. Mã một lần  
+D. Phân tích tần số  
+
+Câu 2: Giao thức SSL/TLS được sử dụng chủ yếu trong:  
+*A. Trình duyệt web và thương mại điện tử  
+B. Lưu trữ dữ liệu  
+C. Tạo khóa ngẫu nhiên  
+D. Nén dữ liệu  
+
+Câu 3: VPN (Virtual Private Network) sử dụng mật mã học để:  
+*A. Tạo kênh giao tiếp an toàn qua mạng công cộng  
+B. Tạo chữ ký số  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 4: Trong thương mại điện tử, mật mã học đảm bảo:  
+*A. Tính bí mật, toàn vẹn, và xác thực  
+B. Tính nén của dữ liệu  
+C. Tính sẵn sàng của hệ thống  
+D. Tính đơn giản của giao dịch  
+
+Câu 5: Chữ ký số được sử dụng trong thương mại điện tử để:  
+*A. Xác minh danh tính và đảm bảo không thể phủ nhận  
+B. Mã hóa dữ liệu  
+C. Nén dữ liệu  
+D. Tạo khóa đối xứng  
+
+Câu 6: Blockchain sử dụng mật mã học để:  
+*A. Đảm bảo tính toàn vẹn và xác thực của giao dịch  
+B. Tạo dữ liệu ngẫu nhiên  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 7: Trong blockchain, hàm băm được sử dụng để:  
+*A. Liên kết các khối và đảm bảo tính toàn vẹn  
+B. Mã hóa giao dịch  
+C. Tạo khóa công khai  
+D. Nén dữ liệu  
+
+Câu 8: Tiền mã hóa (Cryptocurrency) như Bitcoin sử dụng:  
+*A. Chữ ký số và hàm băm  
+B. Mã hoán vị  
+C. Mã một lần  
+D. Phép XOR đơn giản  
+
+Câu 9: Giao thức IPsec được ứng dụng trong:  
+*A. VPN và bảo mật tầng mạng  
+B. Lưu trữ dữ liệu  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 10: Trong lưu trữ an toàn, mật mã học được sử dụng để:  
+*A. Mã hóa dữ liệu trên ổ cứng  
+B. Tạo khóa ngẫu nhiên  
+C. Phân tích tần số  
+D. Sắp xếp dữ liệu  
+
+Câu 11: Một ứng dụng của mật mã học trong email là:  
+*A. S/MIME và PGP  
+B. Mã hoán vị  
+C. Mã Caesar  
+D. Phân tích tần số  
+
+Câu 12: Giao thức PGP (Pretty Good Privacy) được sử dụng để:  
+*A. Mã hóa và ký số email  
+B. Tạo khóa đối xứng  
+C. Nén email  
+D. Phân tích nội dung email  
+
+Câu 13: Trong blockchain, chữ ký số được sử dụng để:  
+*A. Xác minh giao dịch  
+B. Mã hóa dữ liệu  
+C. Tạo khối mới  
+D. Nén dữ liệu  
+
+Câu 14: SSL/TLS bảo vệ giao tiếp giữa:  
+*A. Trình duyệt và máy chủ web  
+B. Máy chủ và ổ cứng  
+C. Người dùng và khóa đối xứng  
+D. Người dùng và hàm băm  
+
+Câu 15: Trong thương mại điện tử, chứng chỉ số được sử dụng để:  
+*A. Xác minh danh tính của máy chủ  
+B. Tạo khóa đối xứng  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 16: Mật mã học được sử dụng trong hệ thống thanh toán điện tử để:  
+*A. Bảo vệ thông tin thẻ tín dụng  
+B. Tạo mã hoán vị  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 17: Một ví dụ về ứng dụng của mật mã học trong IoT (Internet of Things) là:  
+*A. Bảo mật giao tiếp giữa các thiết bị  
+B. Tạo dữ liệu ngẫu nhiên  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 18: Trong blockchain, Proof of Work (PoW) sử dụng:  
+*A. Hàm băm để xác minh tính hợp lệ của khối  
+B. Mã hóa đối xứng  
+C. Mã hoán vị  
+D. Mã một lần  
+
+Câu 19: Giao thức S/MIME được sử dụng để:  
+*A. Mã hóa và ký số email  
+B. Tạo khóa công khai  
+C. Nén email  
+D. Phân tích nội dung email  
+
+Câu 20: Trong VPN, giao thức nào thường được sử dụng để mã hóa?  
+*A. IPsec hoặc SSL/TLS  
+B. Mã Caesar  
+C. Mã hoán vị  
+D. Mã một lần  
+
+Câu 21: Mật mã học được sử dụng trong hệ thống xác thực sinh trắc học để:  
+*A. Mã hóa dữ liệu sinh trắc học  
+B. Tạo dữ liệu ngẫu nhiên  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 22: Trong blockchain, hàm băm SHA-256 được sử dụng để:  
+*A. Tạo mã định danh cho khối  
+B. Mã hóa giao dịch  
+C. Tạo khóa đối xứng  
+D. Nén dữ liệu  
+
+Câu 23: Một ưu điểm của SSL/TLS trong thương mại điện tử là:  
+*A. Bảo vệ giao tiếp giữa khách hàng và máy chủ  
+B. Tăng tốc độ giao dịch  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 24: Trong hệ thống thanh toán, chữ ký số đảm bảo:  
+*A. Tính không thể phủ nhận của giao dịch  
+B. Tính nén của dữ liệu  
+C. Tính sẵn sàng của hệ thống  
+D. Tính đơn giản của giao dịch  
+
+Câu 25: Giao thức SSH (Secure Shell) được sử dụng để:  
+*A. Truy cập từ xa an toàn  
+B. Tạo chữ ký số  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 26: Trong blockchain, chữ ký số đảm bảo:  
+*A. Giao dịch được thực hiện bởi đúng người gửi  
+B. Dữ liệu được nén  
+C. Khối được mã hóa  
+D. Khóa công khai được tạo  
+
+Câu 27: Mật mã học được ứng dụng trong lưu trữ đám mây để:  
+*A. Mã hóa dữ liệu trước khi tải lên  
+B. Tạo dữ liệu ngẫu nhiên  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 28: Trong thương mại điện tử, giao thức SET (Secure Electronic Transaction) được phát triển bởi:  
+*A. Visa và Mastercard  
+B. IEEE  
+C. NIST  
+D. IETF  
+
+Câu 29: Giao thức TLS được sử dụng trong:  
+*A. HTTPS và giao tiếp an toàn trên web  
+B. Lưu trữ dữ liệu  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 30: Trong blockchain, Merkle Tree được sử dụng để:  
+*A. Tổ chức và xác minh giao dịch hiệu quả  
+B. Mã hóa dữ liệu  
+C. Tạo khóa công khai  
+D. Nén dữ liệu  
+
+Câu 31: Mật mã học được sử dụng trong hệ thống bầu cử điện tử để:  
+*A. Đảm bảo tính bí mật và xác thực của phiếu bầu  
+B. Tạo dữ liệu ngẫu nhiên  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 32: Trong VPN, mã hóa được sử dụng để:  
+*A. Bảo vệ dữ liệu trên kênh công cộng  
+B. Tạo chữ ký số  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 33: Giao thức PGP sử dụng:  
+*A. Kết hợp mã hóa đối xứng và khóa công khai  
+B. Chỉ mã hóa đối xứng  
+C. Chỉ mã hóa khóa công khai  
+D. Mã hoán vị  
+
+Câu 34: Trong IoT, mật mã học đảm bảo:  
+*A. Tính an toàn của giao tiếp giữa các thiết bị  
+B. Tính nén của dữ liệu  
+C. Tính sẵn sàng của hệ thống  
+D. Tính đơn giản của thiết bị  
+
+Câu 35: Trong blockchain, hàm băm được sử dụng để:  
+*A. Đảm bảo tính bất biến của chuỗi khối  
+B. Mã hóa dữ liệu  
+C. Tạo khóa đối xứng  
+D. Nén dữ liệu  
+
+Câu 36: Giao thức SSH sử dụng:  
+*A. Mã hóa khóa công khai và đối xứng  
+B. Mã hoán vị  
+C. Mã một lần  
+D. Phân tích tần số  
+
+Câu 37: Trong thương mại điện tử, chứng chỉ số được sử dụng để:  
+*A. Xác minh danh tính của các bên giao dịch  
+B. Tạo khóa đối xứng  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 38: Trong blockchain, Proof of Stake (PoS) là:  
+*A. Cơ chế đồng thuận thay thế cho Proof of Work  
+B. Phương pháp mã hóa dữ liệu  
+C. Phương pháp tạo chữ ký số  
+D. Phương pháp nén dữ liệu  
+
+Câu 39: Mật mã học được ứng dụng trong hệ thống y tế để:  
+*A. Bảo vệ dữ liệu bệnh nhân  
+B. Tạo dữ liệu ngẫu nhiên  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 40: Trong SSL/TLS, chứng chỉ số được cấp bởi:  
+*A. Cơ quan cấp chứng chỉ (CA)  
+B. Người dùng  
+C. Máy chủ web  
+D. Hàm băm  
+
+Câu 41: Trong blockchain, mỗi khối chứa:  
+*A. Hàm băm của khối trước  
+B. Khóa đối xứng  
+C. Dữ liệu nén  
+D. Dữ liệu ngẫu nhiên  
+
+Câu 42: Giao thức S/MIME được sử dụng trong:  
+*A. Mã hóa và ký số email  
+B. Tạo khóa công khai  
+C. Nén email  
+D. Phân tích nội dung email  
+
+Câu 43: Trong thương mại điện tử, mật mã học giúp ngăn chặn:  
+*A. Gian lận và đánh cắp danh tính  
+B. Tăng tốc độ giao dịch  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 44: Trong VPN, giao thức L2TP thường được kết hợp với:  
+*A. IPsec  
+B. SSL/TLS  
+C. Mã Caesar  
+D. Mã một lần  
+
+Câu 45: Trong blockchain, chữ ký số được sử dụng để:  
+*A. Xác minh nguồn gốc giao dịch  
+B. Mã hóa dữ liệu  
+C. Tạo khối mới  
+D. Nén dữ liệu  
+
+Câu 46: Mật mã học được sử dụng trong hệ thống GPS để:  
+*A. Bảo vệ tín hiệu định vị  
+B. Tạo dữ liệu ngẫu nhiên  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 47: Trong thương mại điện tử, giao thức HTTPS sử dụng:  
+*A. SSL/TLS  
+B. Mã hoán vị  
+C. Mã một lần  
+D. Phân tích tần số  
+
+Câu 48: Trong blockchain, tính bất biến (Immutability) được đảm bảo bởi:  
+*A. Hàm băm và liên kết khối  
+B. Mã hóa đối xứng  
+C. Mã hóa khóa công khai  
+D. Nén dữ liệu  
+
+Câu 49: Giao thức SSH được sử dụng để:  
+*A. Truy cập và quản lý hệ thống từ xa an toàn  
+B. Tạo chữ ký số  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 50: Trong lưu trữ đám mây, dữ liệu được mã hóa để:  
+*A. Ngăn chặn truy cập trái phép  
+B. Tăng tốc độ tải lên  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 51: Trong blockchain, Merkle Root được sử dụng để:  
+*A. Tóm tắt tất cả giao dịch trong một khối  
+B. Mã hóa dữ liệu  
+C. Tạo khóa công khai  
+D. Nén dữ liệu  
+
+Câu 52: Trong thương mại điện tử, chữ ký số ngăn chặn:  
+*A. Giả mạo danh tính  
+B. Tăng tốc độ giao dịch  
+C. Nén dữ liệu  
+D. Tạo khóa ngẫu nhiên  
+
+Câu 53: Giao thức IPsec được sử dụng trong VPN để:  
+*A. Mã hóa và xác thực dữ liệu  
+B. Tạo chữ ký số  
+C. Nén dữ liệu  
+D. Phân tích tần số  
+
+Câu 54: Trong hệ thống y tế, mật mã học bảo vệ:  
+*A. Hồ sơ bệnh nhân và giao tiếp y tế  
+B. Tốc độ xử lý dữ liệu  
+C. Kích thước dữ liệu  
+D. Tần số dữ liệu  
+
+Câu 55: Trong blockchain, giao dịch được xác minh bằng:  
+*A. Chữ ký số và khóa công khai  
+B. Mã hóa đối xứng  
+C. Mã hoán vị  
+D. Nén dữ liệu  
+
+Câu 56: Giao thức TLS được sử dụng trong:  
+*A. Bảo mật giao tiếp web  
+B. Lưu trữ dữ liệu  
+C. Tạo chữ ký số  
+D. Nén dữ liệu  
+
+Câu 57: Trong thương mại điện tử, chứng chỉ số đảm bảo:  
+*A. Danh tính của máy chủ là hợp lệ  
+B. Tốc độ giao dịch nhanh  
+C. Dữ liệu được nén  
+D. Khóa ngẫu nhiên được tạo  
+
+Câu 58: Trong blockchain, hàm băm đảm bảo:  
+*A. Tính toàn vẹn của chuỗi khối  
+B. Tính nén của dữ liệu  
+C. Tính sẵn sàng của hệ thống  
+D. Tính đơn giản của giao dịch  
+
+Câu 59: Mật mã học được sử dụng trong hệ thống bầu cử điện tử để:  
+*A. Đảm bảo tính bí mật của phiếu bầu  
+B. Tăng tốc độ bầu cử  
+C. Nén dữ liệu  
+D. Tạo dữ lãngẫu nhiên  
+
+Câu 60: Trong IoT, mật mã học được sử dụng để:  
+*A. Bảo vệ dữ liệu và giao tiếp giữa các thiết bị  
+B. Tạo dữ liệu ngẫu nhiên  
+C. Nén dữ liệu  
+D. Phân tích tần số
